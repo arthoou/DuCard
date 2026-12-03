@@ -1,0 +1,67 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.141'
+}
+group = 'com.arthou.ducard'
+version = '1.0.1'
+base { archivesName = 'ducard-neoforge-1.21.1' }
+java { toolchain.languageVersion = JavaLanguageVersion.of(21); withSourcesJar() }
+repositories { mavenCentral() }
+neoForge {
+    version = '21.1.228'
+    runs {
+        client { client() }
+        server { server(); programArgument '--nogui' }
+        smokeServer { server(); programArgument '--nogui'; systemProperty 'ducard.smokeServer', 'true' }
+        integrationServer { server(); programArgument '--nogui'; systemProperty 'ducard.integrationServer', 'true' }
+        integrationClient {
+            client()
+            systemProperty 'ducard.integrationClient', 'true'
+            systemProperty 'ducard.testPort', project.findProperty('testPort') ?: '25567'
+            systemProperty 'ducard.testOutput', project.findProperty('testOutput') ?: layout.buildDirectory.dir('integration-check').get().asFile.absolutePath
+            programArgument '--username'
+            programArgument 'DuCardLocalTest'
+            programArgument '--width'
+            programArgument '1440'
+            programArgument '--height'
+            programArgument '960'
+        }
+        preview {
+            client()
+            systemProperty 'ducard.preview', 'true'
+            systemProperty 'ducard.previewDir', project.findProperty('previewDir') ?: layout.buildDirectory.dir('previews').get().asFile.absolutePath
+            programArgument '--width'
+            programArgument '1440'
+            programArgument '--height'
+            programArgument '960'
+        }
+    }
+    mods { ducard { sourceSet sourceSets.main } }
+}
+dependencies {
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.11.4'
+    testImplementation 'com.google.code.gson:gson:2.11.0'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8'; options.release = 21 }
+tasks.named('processResources').configure {
+    from('docs') { include 'THIRD-PARTY-NOTICES.txt'; into 'META-INF' }
+}
+tasks.named('jar').configure { exclude '**/PreviewCapture*'; exclude '**/IntegrationCheck*' }
+tasks.register('verifyModJar') {
+    dependsOn tasks.named('jar')
+    doLast {
+        def artifact = tasks.jar.archiveFile.get().asFile
+        new java.util.zip.ZipFile(artifact).withCloseable { zip ->
+            def names = zip.entries().collect { it.name }
+            assert names.contains('com/arthou/ducard/DuCard.class') : 'Mod bootstrap is missing from JAR'
+            assert names.contains('com/arthou/ducard/client/SetupScreen.class') : 'Setup interface is missing from JAR'
+            assert names.count { it.startsWith('assets/ducard/textures/flags/pride/') && it.endsWith('.png') } == 32 : 'The JAR must include all 32 reference flags'
+            def audio = names.findAll { it.endsWith('.ogg') }
+            assert audio.size() == 24 : 'The JAR must include all 24 English clips'
+            assert audio.every { it.startsWith('assets/ducard/sounds/dutts/en_us/') } : 'Only English narration may be bundled'
+        }
+    }
+}
+tasks.named('check').configure { dependsOn tasks.named('verifyModJar') }
+test { useJUnitPlatform() }

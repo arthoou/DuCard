@@ -1,0 +1,374 @@
+{
+  "durationSeconds": 7.131458,
+  "mouthAnalysis": "RMS, 40 ms windows",
+  "captionTiming": "voiced-energy-proportional estimate; aligned by equivalent sentence where available",
+  "mouth": [
+    {
+      "start": 0.0,
+      "end": 0.08,
+      "open": false
+    },
+    {
+      "start": 0.08,
+      "end": 0.68,
+      "open": true
+    },
+    {
+      "start": 0.68,
+      "end": 0.72,
+      "open": false
+    },
+    {
+      "start": 0.72,
+      "end": 1.04,
+      "open": true
+    },
+    {
+      "start": 1.04,
+      "end": 1.48,
+      "open": false
+    },
+    {
+      "start": 1.48,
+      "end": 1.68,
+      "open": true
+    },
+    {
+      "start": 1.68,
+      "end": 1.76,
+      "open": false
+    },
+    {
+      "start": 1.76,
+      "end": 1.88,
+      "open": true
+    },
+    {
+      "start": 1.88,
+      "end": 1.92,
+      "open": false
+    },
+    {
+      "start": 1.92,
+      "end": 2.16,
+      "open": true
+    },
+    {
+      "start": 2.16,
+      "end": 2.24,
+      "open": false
+    },
+    {
+      "start": 2.24,
+      "end": 2.44,
+      "open": true
+    },
+    {
+      "start": 2.44,
+      "end": 2.52,
+      "open": false
+    },
+    {
+      "start": 2.52,
+      "end": 2.96,
+      "open": true
+    },
+    {
+      "start": 2.96,
+      "end": 3.0,
+      "open": false
+    },
+    {
+      "start": 3.0,
+      "end": 3.24,
+      "open": true
+    },
+    {
+      "start": 3.24,
+      "end": 3.32,
+      "open": false
+    },
+    {
+      "start": 3.32,
+      "end": 3.64,
+      "open": true
+    },
+    {
+      "start": 3.64,
+      "end": 4.04,
+      "open": false
+    },
+    {
+      "start": 4.04,
+      "end": 4.24,
+      "open": true
+    },
+    {
+      "start": 4.24,
+      "end": 4.28,
+      "open": false
+    },
+    {
+      "start": 4.28,
+      "end": 4.8,
+      "open": true
+    },
+    {
+      "start": 4.8,
+      "end": 4.92,
+      "open": false
+    },
+    {
+      "start": 4.92,
+      "end": 5.08,
+      "open": true
+    },
+    {
+      "start": 5.08,
+      "end": 5.12,
+      "open": false
+    },
+    {
+      "start": 5.12,
+      "end": 5.36,
+      "open": true
+    },
+    {
+      "start": 5.36,
+      "end": 5.4,
+      "open": false
+    },
+    {
+      "start": 5.4,
+      "end": 5.64,
+      "open": true
+    },
+    {
+      "start": 5.64,
+      "end": 5.68,
+      "open": false
+    },
+    {
+      "start": 5.68,
+      "end": 6.04,
+      "open": true
+    },
+    {
+      "start": 6.04,
+      "end": 6.12,
+      "open": false
+    },
+    {
+      "start": 6.12,
+      "end": 6.52,
+      "open": true
+    },
+    {
+      "start": 6.52,
+      "end": 6.56,
+      "open": false
+    },
+    {
+      "start": 6.56,
+      "end": 6.76,
+      "open": true
+    },
+    {
+      "start": 6.76,
+      "end": 6.8,
+      "open": false
+    },
+    {
+      "start": 6.8,
+      "end": 7.12,
+      "open": true
+    },
+    {
+      "start": 7.12,
+      "end": 7.131458,
+      "open": false
+    }
+  ],
+  "captions": {
+    "en_us": [
+      {
+        "start": 0,
+        "end": 0.96,
+        "text": "Here's your DuCard!"
+      },
+      {
+        "start": 0.96,
+        "end": 2.8,
+        "text": "Check your character's details"
+      },
+      {
+        "start": 2.8,
+        "end": 3.48,
+        "text": "and photo."
+      },
+      {
+        "start": 3.48,
+        "end": 5.2,
+        "text": "You can go back"
+      },
+      {
+        "start": 5.2,
+        "end": 6.48,
+        "text": "and edit anything before"
+      },
+      {
+        "start": 6.48,
+        "end": 7.131458,
+        "text": "you confirm."
+      }
+    ],
+    "pt_br": [
+      {
+        "start": 0,
+        "end": 0.792,
+        "text": "Aqui está o seu"
+      },
+      {
+        "start": 0.792,
+        "end": 0.96,
+        "text": "DuCard!"
+      },
+      {
+        "start": 0.96,
+        "end": 2.346667,
+        "text": "Confira os dados e"
+      },
+      {
+        "start": 2.346667,
+        "end": 3.213333,
+        "text": "a foto do seu"
+      },
+      {
+        "start": 3.213333,
+        "end": 3.48,
+        "text": "personagem."
+      },
+      {
+        "start": 3.48,
+        "end": 5.2,
+        "text": "Você pode voltar e"
+      },
+      {
+        "start": 5.2,
+        "end": 6.48,
+        "text": "editar qualquer informação antes"
+      },
+      {
+        "start": 6.48,
+        "end": 7.131458,
+        "text": "de confirmar."
+      }
+    ],
+    "es_es": [
+      {
+        "start": 0,
+        "end": 0.96,
+        "text": "¡Aquí tienes tu DuCard!"
+      },
+      {
+        "start": 0.96,
+        "end": 2.346667,
+        "text": "Revisa los datos y"
+      },
+      {
+        "start": 2.346667,
+        "end": 3.213333,
+        "text": "la foto de tu"
+      },
+      {
+        "start": 3.213333,
+        "end": 3.48,
+        "text": "personaje."
+      },
+      {
+        "start": 3.48,
+        "end": 5.324444,
+        "text": "Puedes volver y editar"
+      },
+      {
+        "start": 5.324444,
+        "end": 6.808889,
+        "text": "cualquier información antes de"
+      },
+      {
+        "start": 6.808889,
+        "end": 7.131458,
+        "text": "confirmar."
+      }
+    ],
+    "fr_fr": [
+      {
+        "start": 0,
+        "end": 0.96,
+        "text": "Voici ta DuCard !"
+      },
+      {
+        "start": 0.96,
+        "end": 2.346667,
+        "text": "Vérifie les informations et"
+      },
+      {
+        "start": 2.346667,
+        "end": 3.213333,
+        "text": "la photo de ton"
+      },
+      {
+        "start": 3.213333,
+        "end": 3.48,
+        "text": "personnage."
+      },
+      {
+        "start": 3.48,
+        "end": 5.058182,
+        "text": "Tu peux revenir en"
+      },
+      {
+        "start": 5.058182,
+        "end": 6.276364,
+        "text": "arrière et tout modifier"
+      },
+      {
+        "start": 6.276364,
+        "end": 7.131458,
+        "text": "avant de confirmer."
+      }
+    ],
+    "de_de": [
+      {
+        "start": 0,
+        "end": 0.96,
+        "text": "Hier ist deine DuCard!"
+      },
+      {
+        "start": 0.96,
+        "end": 2.52,
+        "text": "Prüfe die Angaben und"
+      },
+      {
+        "start": 2.52,
+        "end": 3.48,
+        "text": "das Foto deines Charakters."
+      },
+      {
+        "start": 3.48,
+        "end": 5.324444,
+        "text": "Du kannst vor der"
+      },
+      {
+        "start": 5.324444,
+        "end": 6.808889,
+        "text": "Bestätigung zurückgehen und alles"
+      },
+      {
+        "start": 6.808889,
+        "end": 7.131458,
+        "text": "bearbeiten."
+      }
+    ]
+  }
+}

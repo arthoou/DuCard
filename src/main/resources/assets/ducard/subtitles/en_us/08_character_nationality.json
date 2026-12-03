@@ -1,0 +1,354 @@
+{
+  "durationSeconds": 7.862875,
+  "mouthAnalysis": "RMS, 40 ms windows",
+  "captionTiming": "voiced-energy-proportional estimate; aligned by equivalent sentence where available",
+  "mouth": [
+    {
+      "start": 0.0,
+      "end": 0.04,
+      "open": false
+    },
+    {
+      "start": 0.04,
+      "end": 0.6,
+      "open": true
+    },
+    {
+      "start": 0.6,
+      "end": 0.68,
+      "open": false
+    },
+    {
+      "start": 0.68,
+      "end": 0.92,
+      "open": true
+    },
+    {
+      "start": 0.92,
+      "end": 0.96,
+      "open": false
+    },
+    {
+      "start": 0.96,
+      "end": 2.08,
+      "open": true
+    },
+    {
+      "start": 2.08,
+      "end": 2.52,
+      "open": false
+    },
+    {
+      "start": 2.52,
+      "end": 2.76,
+      "open": true
+    },
+    {
+      "start": 2.76,
+      "end": 2.8,
+      "open": false
+    },
+    {
+      "start": 2.8,
+      "end": 2.88,
+      "open": true
+    },
+    {
+      "start": 2.88,
+      "end": 2.92,
+      "open": false
+    },
+    {
+      "start": 2.92,
+      "end": 3.08,
+      "open": true
+    },
+    {
+      "start": 3.08,
+      "end": 3.16,
+      "open": false
+    },
+    {
+      "start": 3.16,
+      "end": 3.6,
+      "open": true
+    },
+    {
+      "start": 3.6,
+      "end": 3.68,
+      "open": false
+    },
+    {
+      "start": 3.68,
+      "end": 4.24,
+      "open": true
+    },
+    {
+      "start": 4.24,
+      "end": 4.28,
+      "open": false
+    },
+    {
+      "start": 4.28,
+      "end": 4.32,
+      "open": true
+    },
+    {
+      "start": 4.32,
+      "end": 4.4,
+      "open": false
+    },
+    {
+      "start": 4.4,
+      "end": 4.72,
+      "open": true
+    },
+    {
+      "start": 4.72,
+      "end": 5.16,
+      "open": false
+    },
+    {
+      "start": 5.16,
+      "end": 5.8,
+      "open": true
+    },
+    {
+      "start": 5.8,
+      "end": 5.88,
+      "open": false
+    },
+    {
+      "start": 5.88,
+      "end": 6.24,
+      "open": true
+    },
+    {
+      "start": 6.24,
+      "end": 6.32,
+      "open": false
+    },
+    {
+      "start": 6.32,
+      "end": 6.56,
+      "open": true
+    },
+    {
+      "start": 6.56,
+      "end": 6.64,
+      "open": false
+    },
+    {
+      "start": 6.64,
+      "end": 6.76,
+      "open": true
+    },
+    {
+      "start": 6.76,
+      "end": 6.8,
+      "open": false
+    },
+    {
+      "start": 6.8,
+      "end": 7.52,
+      "open": true
+    },
+    {
+      "start": 7.52,
+      "end": 7.6,
+      "open": false
+    },
+    {
+      "start": 7.6,
+      "end": 7.76,
+      "open": true
+    },
+    {
+      "start": 7.76,
+      "end": 7.862875,
+      "open": false
+    }
+  ],
+  "captions": {
+    "en_us": [
+      {
+        "start": 0,
+        "end": 1.250909,
+        "text": "What is your character's"
+      },
+      {
+        "start": 1.250909,
+        "end": 1.523636,
+        "text": "nationality?"
+      },
+      {
+        "start": 1.523636,
+        "end": 3.214545,
+        "text": "Search for a country"
+      },
+      {
+        "start": 3.214545,
+        "end": 4.505455,
+        "text": "and choose its flag."
+      },
+      {
+        "start": 4.505455,
+        "end": 6.116364,
+        "text": "This choice is independent"
+      },
+      {
+        "start": 6.116364,
+        "end": 7.407273,
+        "text": "of the language you"
+      },
+      {
+        "start": 7.407273,
+        "end": 7.862875,
+        "text": "speak."
+      }
+    ],
+    "pt_br": [
+      {
+        "start": 0,
+        "end": 0.899221,
+        "text": "Qual é a nacionalidade"
+      },
+      {
+        "start": 0.899221,
+        "end": 1.523636,
+        "text": "do seu personagem?"
+      },
+      {
+        "start": 1.523636,
+        "end": 3.214545,
+        "text": "Pesquise um país e"
+      },
+      {
+        "start": 3.214545,
+        "end": 4.505455,
+        "text": "escolha a bandeira dele."
+      },
+      {
+        "start": 4.505455,
+        "end": 6.116364,
+        "text": "Essa escolha é independente"
+      },
+      {
+        "start": 6.116364,
+        "end": 7.407273,
+        "text": "do idioma que você"
+      },
+      {
+        "start": 7.407273,
+        "end": 7.862875,
+        "text": "fala."
+      }
+    ],
+    "es_es": [
+      {
+        "start": 0,
+        "end": 0.899221,
+        "text": "¿Cuál es la nacionalidad"
+      },
+      {
+        "start": 0.899221,
+        "end": 1.523636,
+        "text": "de tu personaje?"
+      },
+      {
+        "start": 1.523636,
+        "end": 3.37039,
+        "text": "Busca un país y"
+      },
+      {
+        "start": 3.37039,
+        "end": 4.505455,
+        "text": "elige su bandera."
+      },
+      {
+        "start": 4.505455,
+        "end": 6.332727,
+        "text": "Esta elección es independiente"
+      },
+      {
+        "start": 6.332727,
+        "end": 7.862875,
+        "text": "del idioma que hablas."
+      }
+    ],
+    "fr_fr": [
+      {
+        "start": 0,
+        "end": 0.801818,
+        "text": "Quelle est la nationalité"
+      },
+      {
+        "start": 0.801818,
+        "end": 1.523636,
+        "text": "de ton personnage ?"
+      },
+      {
+        "start": 1.523636,
+        "end": 3.37039,
+        "text": "Recherche un pays et"
+      },
+      {
+        "start": 3.37039,
+        "end": 4.505455,
+        "text": "choisis son drapeau."
+      },
+      {
+        "start": 4.505455,
+        "end": 6.007273,
+        "text": "Ce choix est indépendant"
+      },
+      {
+        "start": 6.007273,
+        "end": 7.189091,
+        "text": "de la langue que"
+      },
+      {
+        "start": 7.189091,
+        "end": 7.862875,
+        "text": "tu parles."
+      }
+    ],
+    "de_de": [
+      {
+        "start": 0,
+        "end": 1.250909,
+        "text": "Welche Nationalität hat dein"
+      },
+      {
+        "start": 1.250909,
+        "end": 1.523636,
+        "text": "Charakter?"
+      },
+      {
+        "start": 1.523636,
+        "end": 3.214545,
+        "text": "Suche nach einem Land"
+      },
+      {
+        "start": 3.214545,
+        "end": 4.505455,
+        "text": "und wähle seine Flagge."
+      },
+      {
+        "start": 4.505455,
+        "end": 6.007273,
+        "text": "Diese Auswahl ist unabhängig"
+      },
+      {
+        "start": 6.007273,
+        "end": 7.189091,
+        "text": "von der Sprache, die"
+      },
+      {
+        "start": 7.189091,
+        "end": 7.862875,
+        "text": "du sprichst."
+      }
+    ]
+  }
+}

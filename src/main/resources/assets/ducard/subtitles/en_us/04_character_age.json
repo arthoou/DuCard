@@ -1,0 +1,154 @@
+{
+  "durationSeconds": 3.526542,
+  "mouthAnalysis": "RMS, 40 ms windows",
+  "captionTiming": "voiced-energy-proportional estimate; aligned by equivalent sentence where available",
+  "mouth": [
+    {
+      "start": 0.0,
+      "end": 0.08,
+      "open": false
+    },
+    {
+      "start": 0.08,
+      "end": 1.24,
+      "open": true
+    },
+    {
+      "start": 1.24,
+      "end": 1.28,
+      "open": false
+    },
+    {
+      "start": 1.28,
+      "end": 1.52,
+      "open": true
+    },
+    {
+      "start": 1.52,
+      "end": 1.96,
+      "open": false
+    },
+    {
+      "start": 1.96,
+      "end": 3.48,
+      "open": true
+    },
+    {
+      "start": 3.48,
+      "end": 3.526542,
+      "open": false
+    }
+  ],
+  "captions": {
+    "en_us": [
+      {
+        "start": 0,
+        "end": 1.288,
+        "text": "How old is your"
+      },
+      {
+        "start": 1.288,
+        "end": 2.02,
+        "text": "character?"
+      },
+      {
+        "start": 2.02,
+        "end": 3.188,
+        "text": "Enter their age using"
+      },
+      {
+        "start": 3.188,
+        "end": 3.526542,
+        "text": "numbers."
+      }
+    ],
+    "pt_br": [
+      {
+        "start": 0,
+        "end": 1.053333,
+        "text": "Quantos anos tem o"
+      },
+      {
+        "start": 1.053333,
+        "end": 2.02,
+        "text": "seu personagem?"
+      },
+      {
+        "start": 2.02,
+        "end": 3.188,
+        "text": "Digite a idade usando"
+      },
+      {
+        "start": 3.188,
+        "end": 3.526542,
+        "text": "números."
+      }
+    ],
+    "es_es": [
+      {
+        "start": 0,
+        "end": 1.288,
+        "text": "¿Cuántos años tiene tu"
+      },
+      {
+        "start": 1.288,
+        "end": 2.02,
+        "text": "personaje?"
+      },
+      {
+        "start": 2.02,
+        "end": 3.188,
+        "text": "Introduce su edad con"
+      },
+      {
+        "start": 3.188,
+        "end": 3.526542,
+        "text": "números."
+      }
+    ],
+    "fr_fr": [
+      {
+        "start": 0,
+        "end": 1.053333,
+        "text": "Quel âge a ton"
+      },
+      {
+        "start": 1.053333,
+        "end": 2.02,
+        "text": "personnage ?"
+      },
+      {
+        "start": 2.02,
+        "end": 3.188,
+        "text": "Saisis son âge en"
+      },
+      {
+        "start": 3.188,
+        "end": 3.526542,
+        "text": "chiffres."
+      }
+    ],
+    "de_de": [
+      {
+        "start": 0,
+        "end": 1.288,
+        "text": "Wie alt ist dein"
+      },
+      {
+        "start": 1.288,
+        "end": 2.02,
+        "text": "Charakter?"
+      },
+      {
+        "start": 2.02,
+        "end": 2.993333,
+        "text": "Gib das Alter in"
+      },
+      {
+        "start": 2.993333,
+        "end": 3.526542,
+        "text": "Ziffern ein."
+      }
+    ]
+  }
+}

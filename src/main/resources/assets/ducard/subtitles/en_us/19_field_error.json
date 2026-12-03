@@ -1,0 +1,254 @@
+{
+  "durationSeconds": 5.27675,
+  "mouthAnalysis": "RMS, 40 ms windows",
+  "captionTiming": "voiced-energy-proportional estimate; aligned by equivalent sentence where available",
+  "mouth": [
+    {
+      "start": 0.0,
+      "end": 0.04,
+      "open": false
+    },
+    {
+      "start": 0.04,
+      "end": 0.28,
+      "open": true
+    },
+    {
+      "start": 0.28,
+      "end": 0.32,
+      "open": false
+    },
+    {
+      "start": 0.32,
+      "end": 0.52,
+      "open": true
+    },
+    {
+      "start": 0.52,
+      "end": 0.56,
+      "open": false
+    },
+    {
+      "start": 0.56,
+      "end": 0.6,
+      "open": true
+    },
+    {
+      "start": 0.6,
+      "end": 0.76,
+      "open": false
+    },
+    {
+      "start": 0.76,
+      "end": 1.2,
+      "open": true
+    },
+    {
+      "start": 1.2,
+      "end": 1.24,
+      "open": false
+    },
+    {
+      "start": 1.24,
+      "end": 1.8,
+      "open": true
+    },
+    {
+      "start": 1.8,
+      "end": 2.32,
+      "open": false
+    },
+    {
+      "start": 2.32,
+      "end": 2.64,
+      "open": true
+    },
+    {
+      "start": 2.64,
+      "end": 2.76,
+      "open": false
+    },
+    {
+      "start": 2.76,
+      "end": 3.24,
+      "open": true
+    },
+    {
+      "start": 3.24,
+      "end": 3.32,
+      "open": false
+    },
+    {
+      "start": 3.32,
+      "end": 3.4,
+      "open": true
+    },
+    {
+      "start": 3.4,
+      "end": 3.48,
+      "open": false
+    },
+    {
+      "start": 3.48,
+      "end": 3.6,
+      "open": true
+    },
+    {
+      "start": 3.6,
+      "end": 3.64,
+      "open": false
+    },
+    {
+      "start": 3.64,
+      "end": 4.72,
+      "open": true
+    },
+    {
+      "start": 4.72,
+      "end": 4.76,
+      "open": false
+    },
+    {
+      "start": 4.76,
+      "end": 4.8,
+      "open": true
+    },
+    {
+      "start": 4.8,
+      "end": 4.84,
+      "open": false
+    },
+    {
+      "start": 4.84,
+      "end": 5.24,
+      "open": true
+    },
+    {
+      "start": 5.24,
+      "end": 5.27675,
+      "open": false
+    }
+  ],
+  "captions": {
+    "en_us": [
+      {
+        "start": 0,
+        "end": 1.261176,
+        "text": "This text is a"
+      },
+      {
+        "start": 1.261176,
+        "end": 2.487059,
+        "text": "little too long."
+      },
+      {
+        "start": 2.487059,
+        "end": 3.748235,
+        "text": "Please shorten it to"
+      },
+      {
+        "start": 3.748235,
+        "end": 4.689412,
+        "text": "fit the limit shown"
+      },
+      {
+        "start": 4.689412,
+        "end": 5.27675,
+        "text": "on screen."
+      }
+    ],
+    "pt_br": [
+      {
+        "start": 0,
+        "end": 1.418039,
+        "text": "Esse texto ficou um"
+      },
+      {
+        "start": 1.418039,
+        "end": 2.487059,
+        "text": "pouco longo."
+      },
+      {
+        "start": 2.487059,
+        "end": 3.983529,
+        "text": "Encurte para respeitar o"
+      },
+      {
+        "start": 3.983529,
+        "end": 5.27675,
+        "text": "limite indicado na tela."
+      }
+    ],
+    "es_es": [
+      {
+        "start": 0,
+        "end": 1.418039,
+        "text": "Este texto es un"
+      },
+      {
+        "start": 1.418039,
+        "end": 2.487059,
+        "text": "poco largo."
+      },
+      {
+        "start": 2.487059,
+        "end": 3.85281,
+        "text": "Acórtalo para respetar el"
+      },
+      {
+        "start": 3.85281,
+        "end": 4.978562,
+        "text": "límite que aparece en"
+      },
+      {
+        "start": 4.978562,
+        "end": 5.27675,
+        "text": "pantalla."
+      }
+    ],
+    "fr_fr": [
+      {
+        "start": 0,
+        "end": 1.261176,
+        "text": "Ce texte est un"
+      },
+      {
+        "start": 1.261176,
+        "end": 2.487059,
+        "text": "peu trop long."
+      },
+      {
+        "start": 2.487059,
+        "end": 3.983529,
+        "text": "Raccourcis-le pour respecter la"
+      },
+      {
+        "start": 3.983529,
+        "end": 5.27675,
+        "text": "limite indiquée à l'écran."
+      }
+    ],
+    "de_de": [
+      {
+        "start": 0,
+        "end": 1.418039,
+        "text": "Dieser Text ist etwas"
+      },
+      {
+        "start": 1.418039,
+        "end": 2.487059,
+        "text": "zu lang."
+      },
+      {
+        "start": 2.487059,
+        "end": 4.151597,
+        "text": "Kürze ihn bitte auf"
+      },
+      {
+        "start": 4.151597,
+        "end": 5.27675,
+        "text": "die angezeigte Länge."
+      }
+    ]
+  }
+}

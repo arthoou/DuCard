@@ -1,0 +1,349 @@
+{
+  "durationSeconds": 8.359208,
+  "mouthAnalysis": "RMS, 40 ms windows",
+  "captionTiming": "voiced-energy-proportional estimate; aligned by equivalent sentence where available",
+  "mouth": [
+    {
+      "start": 0.0,
+      "end": 0.04,
+      "open": false
+    },
+    {
+      "start": 0.04,
+      "end": 0.32,
+      "open": true
+    },
+    {
+      "start": 0.32,
+      "end": 0.36,
+      "open": false
+    },
+    {
+      "start": 0.36,
+      "end": 0.4,
+      "open": true
+    },
+    {
+      "start": 0.4,
+      "end": 0.8,
+      "open": false
+    },
+    {
+      "start": 0.8,
+      "end": 1.52,
+      "open": true
+    },
+    {
+      "start": 1.52,
+      "end": 1.56,
+      "open": false
+    },
+    {
+      "start": 1.56,
+      "end": 2.0,
+      "open": true
+    },
+    {
+      "start": 2.0,
+      "end": 2.08,
+      "open": false
+    },
+    {
+      "start": 2.08,
+      "end": 2.64,
+      "open": true
+    },
+    {
+      "start": 2.64,
+      "end": 3.04,
+      "open": false
+    },
+    {
+      "start": 3.04,
+      "end": 3.24,
+      "open": true
+    },
+    {
+      "start": 3.24,
+      "end": 3.32,
+      "open": false
+    },
+    {
+      "start": 3.32,
+      "end": 3.48,
+      "open": true
+    },
+    {
+      "start": 3.48,
+      "end": 3.52,
+      "open": false
+    },
+    {
+      "start": 3.52,
+      "end": 3.6,
+      "open": true
+    },
+    {
+      "start": 3.6,
+      "end": 3.64,
+      "open": false
+    },
+    {
+      "start": 3.64,
+      "end": 3.8,
+      "open": true
+    },
+    {
+      "start": 3.8,
+      "end": 3.84,
+      "open": false
+    },
+    {
+      "start": 3.84,
+      "end": 4.48,
+      "open": true
+    },
+    {
+      "start": 4.48,
+      "end": 4.76,
+      "open": false
+    },
+    {
+      "start": 4.76,
+      "end": 5.4,
+      "open": true
+    },
+    {
+      "start": 5.4,
+      "end": 5.48,
+      "open": false
+    },
+    {
+      "start": 5.48,
+      "end": 5.92,
+      "open": true
+    },
+    {
+      "start": 5.92,
+      "end": 5.96,
+      "open": false
+    },
+    {
+      "start": 5.96,
+      "end": 6.12,
+      "open": true
+    },
+    {
+      "start": 6.12,
+      "end": 6.16,
+      "open": false
+    },
+    {
+      "start": 6.16,
+      "end": 6.64,
+      "open": true
+    },
+    {
+      "start": 6.64,
+      "end": 6.68,
+      "open": false
+    },
+    {
+      "start": 6.68,
+      "end": 8.32,
+      "open": true
+    },
+    {
+      "start": 8.32,
+      "end": 8.359208,
+      "open": false
+    }
+  ],
+  "captions": {
+    "en_us": [
+      {
+        "start": 0,
+        "end": 0.812,
+        "text": "Great!"
+      },
+      {
+        "start": 0.812,
+        "end": 2.26,
+        "text": "Your language settings are"
+      },
+      {
+        "start": 2.26,
+        "end": 2.592,
+        "text": "ready."
+      },
+      {
+        "start": 2.592,
+        "end": 4.8,
+        "text": "I'll keep speaking English,"
+      },
+      {
+        "start": 4.8,
+        "end": 6.288,
+        "text": "while the interface and"
+      },
+      {
+        "start": 6.288,
+        "end": 7.656,
+        "text": "subtitles follow the languages"
+      },
+      {
+        "start": 7.656,
+        "end": 8.359208,
+        "text": "you chose."
+      }
+    ],
+    "pt_br": [
+      {
+        "start": 0,
+        "end": 0.812,
+        "text": "Ótimo!"
+      },
+      {
+        "start": 0.812,
+        "end": 1.958667,
+        "text": "Suas configurações de idioma"
+      },
+      {
+        "start": 1.958667,
+        "end": 2.592,
+        "text": "estão prontas."
+      },
+      {
+        "start": 2.592,
+        "end": 4.285647,
+        "text": "Vou continuar falando em"
+      },
+      {
+        "start": 4.285647,
+        "end": 5.739294,
+        "text": "inglês, enquanto a interface"
+      },
+      {
+        "start": 5.739294,
+        "end": 6.952941,
+        "text": "e as legendas seguem"
+      },
+      {
+        "start": 6.952941,
+        "end": 8.046588,
+        "text": "os idiomas que você"
+      },
+      {
+        "start": 8.046588,
+        "end": 8.359208,
+        "text": "escolheu."
+      }
+    ],
+    "es_es": [
+      {
+        "start": 0,
+        "end": 0.812,
+        "text": "¡Genial!"
+      },
+      {
+        "start": 0.812,
+        "end": 1.958667,
+        "text": "Tus ajustes de idioma"
+      },
+      {
+        "start": 1.958667,
+        "end": 2.592,
+        "text": "están listos."
+      },
+      {
+        "start": 2.592,
+        "end": 4.354,
+        "text": "Seguiré hablando en inglés,"
+      },
+      {
+        "start": 4.354,
+        "end": 5.876,
+        "text": "mientras la interfaz y"
+      },
+      {
+        "start": 5.876,
+        "end": 7.158,
+        "text": "los subtítulos usarán los"
+      },
+      {
+        "start": 7.158,
+        "end": 8.359208,
+        "text": "idiomas que has elegido."
+      }
+    ],
+    "fr_fr": [
+      {
+        "start": 0,
+        "end": 0.812,
+        "text": "Parfait !"
+      },
+      {
+        "start": 0.812,
+        "end": 1.958667,
+        "text": "Tes réglages de langue"
+      },
+      {
+        "start": 1.958667,
+        "end": 2.592,
+        "text": "sont prêts."
+      },
+      {
+        "start": 2.592,
+        "end": 4.431467,
+        "text": "Je continuerai à parler"
+      },
+      {
+        "start": 4.431467,
+        "end": 6.070933,
+        "text": "anglais, tandis que l'interface"
+      },
+      {
+        "start": 6.070933,
+        "end": 7.3904,
+        "text": "et les sous-titres suivront"
+      },
+      {
+        "start": 7.3904,
+        "end": 8.359208,
+        "text": "les langues choisies."
+      }
+    ],
+    "de_de": [
+      {
+        "start": 0,
+        "end": 0.812,
+        "text": "Super!"
+      },
+      {
+        "start": 0.812,
+        "end": 2.592,
+        "text": "Deine Spracheinstellungen sind fertig."
+      },
+      {
+        "start": 2.592,
+        "end": 4.8,
+        "text": "Ich spreche weiterhin Englisch,"
+      },
+      {
+        "start": 4.8,
+        "end": 6.288,
+        "text": "während Oberfläche und Untertitel"
+      },
+      {
+        "start": 6.288,
+        "end": 7.656,
+        "text": "die von dir gewählten"
+      },
+      {
+        "start": 7.656,
+        "end": 8.359208,
+        "text": "Sprachen verwenden."
+      }
+    ]
+  }
+}

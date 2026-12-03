@@ -1,0 +1,39 @@
+VERIFICAÇÃO DO DUCARD — 2026-11-29
+
+Compilação: Java 21, Minecraft 1.21.1, NeoForge 21.1.228.
+Testes unitários: 11 casos — avanço rápido e liberação da barra de espaço,
+narração sempre em inglês sem alterar os idiomas do jogador e das legendas,
+proteção de campos privados, edição sem publicação antecipada, validação de
+campos e persistência com retomada após recriar o armazenamento.
+
+Teste real entre cliente e servidor dedicado, usando personagem fictício:
+- execução das 14 etapas por payloads reais;
+- idioma falado pt_br e legendas de_de independentes;
+- criação de foto pelo renderer do jogador, com verificação de pixels do modelo;
+- publicação e consulta via /ducard view;
+- somente nome, nacionalidade e foto presentes na resposta pública;
+- gênero, pronomes, sexualidade e biografia omitidos da resposta pública;
+- teleporte final e restauração da gravidade;
+- persistência da ficha após desconexão e encerramento do servidor.
+O resultado e a captura da ficha no mundo foram exportados junto das prévias.
+
+Abertura de cliente e captura de quatro telas reais confirmadas em 1440×960.
+Todos os 32 assets de bandeiras do repositório de referência foram importados.
+O menu contém 35 opções e cinco páginas. Botões de repetir e pular foram removidos.
+
+Limites desta verificação:
+- esta revisão incorpora os 24 áudios em inglês (Salli), com legendas nos cinco idiomas;
+- o fluxo completo cliente/servidor foi verificado antes da incorporação dos áudios;
+- a aceleração do relógio de mídia foi testada. A sincronização por pequenos trechos
+  usa estimativa de energia de voz; não é alinhamento forçado palavra por palavra;
+- NEXEL não estava instalado no teste de ponta a ponta. O adaptador usa os setters,
+  saveConfig e callbacks reais do projeto NEXEL local; a execução conjunta ainda
+  deve ser verificada em um cliente com esse mod;
+- suporte a modelos personalizados depende do renderer do outro mod e não foi
+  validado com esses mods instalados;
+- o telefone ainda não existe; foi disponibilizada somente a API de nacionalidade.
+
+Política atual: áudio sempre en_us, independentemente de Profile.spoken.
+Interface segue o idioma falado escolhido; legendas seguem a escolha independente.
+Os campos reais do NEXEL e seus callbacks permanecem ligados às duas escolhas.
+O manifesto de áudio e os 24 arquivos OGG foram verificados na importação.

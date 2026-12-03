@@ -1,0 +1,219 @@
+{
+  "durationSeconds": 4.597583,
+  "mouthAnalysis": "RMS, 40 ms windows",
+  "captionTiming": "voiced-energy-proportional estimate; aligned by equivalent sentence where available",
+  "mouth": [
+    {
+      "start": 0.0,
+      "end": 0.04,
+      "open": false
+    },
+    {
+      "start": 0.04,
+      "end": 0.24,
+      "open": true
+    },
+    {
+      "start": 0.24,
+      "end": 0.32,
+      "open": false
+    },
+    {
+      "start": 0.32,
+      "end": 0.72,
+      "open": true
+    },
+    {
+      "start": 0.72,
+      "end": 1.2,
+      "open": false
+    },
+    {
+      "start": 1.2,
+      "end": 1.4,
+      "open": true
+    },
+    {
+      "start": 1.4,
+      "end": 1.44,
+      "open": false
+    },
+    {
+      "start": 1.44,
+      "end": 2.32,
+      "open": true
+    },
+    {
+      "start": 2.32,
+      "end": 2.72,
+      "open": false
+    },
+    {
+      "start": 2.72,
+      "end": 2.92,
+      "open": true
+    },
+    {
+      "start": 2.92,
+      "end": 2.96,
+      "open": false
+    },
+    {
+      "start": 2.96,
+      "end": 3.12,
+      "open": true
+    },
+    {
+      "start": 3.12,
+      "end": 3.2,
+      "open": false
+    },
+    {
+      "start": 3.2,
+      "end": 3.32,
+      "open": true
+    },
+    {
+      "start": 3.32,
+      "end": 3.36,
+      "open": false
+    },
+    {
+      "start": 3.36,
+      "end": 3.84,
+      "open": true
+    },
+    {
+      "start": 3.84,
+      "end": 3.92,
+      "open": false
+    },
+    {
+      "start": 3.92,
+      "end": 4.56,
+      "open": true
+    },
+    {
+      "start": 4.56,
+      "end": 4.597583,
+      "open": false
+    }
+  ],
+  "captions": {
+    "en_us": [
+      {
+        "start": 0,
+        "end": 0.588571,
+        "text": "Looking good!"
+      },
+      {
+        "start": 0.588571,
+        "end": 2.045714,
+        "text": "Your photo is ready."
+      },
+      {
+        "start": 2.045714,
+        "end": 3.542857,
+        "text": "You can keep it"
+      },
+      {
+        "start": 3.542857,
+        "end": 4.597583,
+        "text": "or take another one."
+      }
+    ],
+    "pt_br": [
+      {
+        "start": 0,
+        "end": 0.588571,
+        "text": "Ficou ótimo!"
+      },
+      {
+        "start": 0.588571,
+        "end": 2.045714,
+        "text": "Sua foto está pronta."
+      },
+      {
+        "start": 2.045714,
+        "end": 3.542857,
+        "text": "Você pode ficar com"
+      },
+      {
+        "start": 3.542857,
+        "end": 4.597583,
+        "text": "ela ou tirar outra."
+      }
+    ],
+    "es_es": [
+      {
+        "start": 0,
+        "end": 0.588571,
+        "text": "¡Ha quedado genial!"
+      },
+      {
+        "start": 0.588571,
+        "end": 2.045714,
+        "text": "Tu foto está lista."
+      },
+      {
+        "start": 2.045714,
+        "end": 4.185143,
+        "text": "Puedes quedártela o hacer"
+      },
+      {
+        "start": 4.185143,
+        "end": 4.597583,
+        "text": "otra."
+      }
+    ],
+    "fr_fr": [
+      {
+        "start": 0,
+        "end": 0.588571,
+        "text": "Super !"
+      },
+      {
+        "start": 0.588571,
+        "end": 2.045714,
+        "text": "Ta photo est prête."
+      },
+      {
+        "start": 2.045714,
+        "end": 3.43873,
+        "text": "Tu peux la garder"
+      },
+      {
+        "start": 3.43873,
+        "end": 4.351746,
+        "text": "ou en prendre une"
+      },
+      {
+        "start": 4.351746,
+        "end": 4.597583,
+        "text": "autre."
+      }
+    ],
+    "de_de": [
+      {
+        "start": 0,
+        "end": 0.588571,
+        "text": "Sieht gut aus!"
+      },
+      {
+        "start": 0.588571,
+        "end": 2.045714,
+        "text": "Dein Foto ist fertig."
+      },
+      {
+        "start": 2.045714,
+        "end": 3.542857,
+        "text": "Du kannst es behalten"
+      },
+      {
+        "start": 3.542857,
+        "end": 4.597583,
+        "text": "oder ein neues machen."
+      }
+    ]
+  }
+}

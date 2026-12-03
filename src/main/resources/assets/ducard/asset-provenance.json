@@ -1,0 +1,197 @@
+{
+  "pride": [
+    {
+      "id": "agender",
+      "file": "agender.png",
+      "source": "https://raw.githubusercontent.com/GekidoLukas/showyouridentity/main/common/src/main/resources/assets/showyouridentity/textures/font/agender_flag.png",
+      "sha256": "3744f38b828f7e107d90e8e444f9d2e093203193a690008a70fa713430d617f3"
+    },
+    {
+      "id": "aroace",
+      "file": "aroace.png",
+      "source": "https://raw.githubusercontent.com/GekidoLukas/showyouridentity/main/common/src/main/resources/assets/showyouridentity/textures/font/aroace_flag.png",
+      "sha256": "8f80989c985e90b90add0bcc7e982116b9c991e2f4b8f3dec1e7ef5cad7e20d8"
+    },
+    {
+      "id": "aromantic",
+      "file": "aromantic.png",
+      "source": "https://raw.githubusercontent.com/GekidoLukas/showyouridentity/main/common/src/main/resources/assets/showyouridentity/textures/font/aromantic_flag.png",
+      "sha256": "69edf4fc28f340b91cda6ea62299e12b563188e8c092c3324a3503399a7f9c05"
+    },
+    {
+      "id": "asexual",
+      "file": "asexual.png",
+      "source": "https://raw.githubusercontent.com/GekidoLukas/showyouridentity/main/common/src/main/resources/assets/showyouridentity/textures/font/asexual_flag.png",
+      "sha256": "340d54a12ddf943c2b6985ce853570f1fada74dc9ace1670c6ca4530609c82c6"
+    },
+    {
+      "id": "bear_brotherhood",
+      "file": "bear_brotherhood.png",
+      "source": "https://raw.githubusercontent.com/GekidoLukas/showyouridentity/main/common/src/main/resources/assets/showyouridentity/textures/font/bear_brotherhood_flag.png",
+      "sha256": "c915b15d3102b7367aa81256da992cd3841196394e91e15c1e38c668fe73dd95"
+    },
+    {
+      "id": "bisexual",
+      "file": "bisexual.png",
+      "source": "https://raw.githubusercontent.com/GekidoLukas/showyouridentity/main/common/src/main/resources/assets/showyouridentity/textures/font/bisexual_flag.png",
+      "sha256": "6b9d5fa283bbe4967fb22ee97a30bc661fccef4646943297fee1e4226e257a3f"
+    },
+    {
+      "id": "demiboy",
+      "file": "demiboy.png",
+      "source": "https://raw.githubusercontent.com/GekidoLukas/showyouridentity/main/common/src/main/resources/assets/showyouridentity/textures/font/demiboy_flag.png",
+      "sha256": "dadafef1df5c47b585e6b5a800db79d4c346d267ca22530945585479d6c606a1"
+    },
+    {
+      "id": "demigirl",
+      "file": "demigirl.png",
+      "source": "https://raw.githubusercontent.com/GekidoLukas/showyouridentity/main/common/src/main/resources/assets/showyouridentity/textures/font/demigirl_flag.png",
+      "sha256": "0732b2f27d1b5a56f8fba2aef6023234f1f88ce88c11aaf8714b3a234aa3276c"
+    },
+    {
+      "id": "demiromantic",
+      "file": "demiromantic.png",
+      "source": "https://raw.githubusercontent.com/GekidoLukas/showyouridentity/main/common/src/main/resources/assets/showyouridentity/textures/font/demiromantic_flag.png",
+      "sha256": "c70ce2e57cea5f72dd2c396d9beaf7e4f131e9b79a1ef2adc0315dda8408e0fb"
+    },
+    {
+      "id": "demisexual",
+      "file": "demisexual.png",
+      "source": "https://raw.githubusercontent.com/GekidoLukas/showyouridentity/main/common/src/main/resources/assets/showyouridentity/textures/font/demisexual_flag.png",
+      "sha256": "60b570674d2d2f4bb74ba1e17c75e204eac8289d37a306522d63e81e26b3906d"
+    },
+    {
+      "id": "femboy",
+      "file": "femboy.png",
+      "source": "https://raw.githubusercontent.com/GekidoLukas/showyouridentity/main/common/src/main/resources/assets/showyouridentity/textures/font/femboy_flag.png",
+      "sha256": "7d50fb77d788fe35caf86444b51e508a38d0a6c9614b836c209e9bd1450f1dd2"
+    },
+    {
+      "id": "gay",
+      "file": "gay.png",
+      "source": "https://raw.githubusercontent.com/GekidoLukas/showyouridentity/main/common/src/main/resources/assets/showyouridentity/textures/font/gay_flag.png",
+      "sha256": "e6aff29895572c87c2ca4b88a60ef9a5d62a53ae36959f08d518c05d531928cc"
+    },
+    {
+      "id": "genderfluid",
+      "file": "genderfluid.png",
+      "source": "https://raw.githubusercontent.com/GekidoLukas/showyouridentity/main/common/src/main/resources/assets/showyouridentity/textures/font/genderfluid_flag.png",
+      "sha256": "849fa64af4a96442e64611f37858f35dd26273416c02c5f9050081a651e7003c"
+    },
+    {
+      "id": "genderqueer",
+      "file": "genderqueer.png",
+      "source": "https://raw.githubusercontent.com/GekidoLukas/showyouridentity/main/common/src/main/resources/assets/showyouridentity/textures/font/genderqueer_flag.png",
+      "sha256": "b52440bbb34f60101291d45527660fce7c8ec5713c2e80a9347c190e25f89250"
+    },
+    {
+      "id": "intersex",
+      "file": "intersex.png",
+      "source": "https://raw.githubusercontent.com/GekidoLukas/showyouridentity/main/common/src/main/resources/assets/showyouridentity/textures/font/intersex_flag.png",
+      "sha256": "a51c343df3da1ac02c54d64929e1f1ef832c1fe6615938b8afa5316ec6b4fe55"
+    },
+    {
+      "id": "lesbian",
+      "file": "lesbian.png",
+      "source": "https://raw.githubusercontent.com/GekidoLukas/showyouridentity/main/common/src/main/resources/assets/showyouridentity/textures/font/lesbian_flag.png",
+      "sha256": "8715f7691eee6b11fd107e866af9a678ccac4de28dffcaf4334c2ae235e2f557"
+    },
+    {
+      "id": "neptunic",
+      "file": "neptunic.png",
+      "source": "https://raw.githubusercontent.com/GekidoLukas/showyouridentity/main/common/src/main/resources/assets/showyouridentity/textures/font/neptunic_flag.png",
+      "sha256": "342a0ec59389d74ff11300d62202846ebdd61b33021e5a9af08ea037bcb89523"
+    },
+    {
+      "id": "non_binary",
+      "file": "non_binary.png",
+      "source": "https://raw.githubusercontent.com/GekidoLukas/showyouridentity/main/common/src/main/resources/assets/showyouridentity/textures/font/non_binary_flag.png",
+      "sha256": "fb7ff4d537bca49e8e6cd45a6ad3966c1b8d9355eba22889e1436d523e070193"
+    },
+    {
+      "id": "omnisexual",
+      "file": "omnisexual.png",
+      "source": "https://raw.githubusercontent.com/GekidoLukas/showyouridentity/main/common/src/main/resources/assets/showyouridentity/textures/font/omnisexual_flag.png",
+      "sha256": "8b01eeebc3a321500d1d0a9a78c700a5c49d6265d27eb203181b6801021e7ee1"
+    },
+    {
+      "id": "pansexual",
+      "file": "pansexual.png",
+      "source": "https://raw.githubusercontent.com/GekidoLukas/showyouridentity/main/common/src/main/resources/assets/showyouridentity/textures/font/pansexual_flag.png",
+      "sha256": "f595c47ab6632b4cfa0d21a48d8025ba404a28fb6cd9d4ce113d3acb27ef029e"
+    },
+    {
+      "id": "polyamory",
+      "file": "polyamory.png",
+      "source": "https://raw.githubusercontent.com/GekidoLukas/showyouridentity/main/common/src/main/resources/assets/showyouridentity/textures/font/polyamory_flag.png",
+      "sha256": "642dfa00f9a1af699d81f484226bd3ad8c1118e05fb64951da9d373d979bb9e1"
+    },
+    {
+      "id": "polysexual",
+      "file": "polysexual.png",
+      "source": "https://raw.githubusercontent.com/GekidoLukas/showyouridentity/main/common/src/main/resources/assets/showyouridentity/textures/font/polysexual_flag.png",
+      "sha256": "6d8d94607afde8f6a647ce663bcc7dc982dabbf3d99d453561d3e1dc064f06c5"
+    },
+    {
+      "id": "progress_pride",
+      "file": "progress_pride.png",
+      "source": "https://raw.githubusercontent.com/GekidoLukas/showyouridentity/main/common/src/main/resources/assets/showyouridentity/textures/font/progress_pride_flag.png",
+      "sha256": "08b825a669c7b6906162c8fc44b0d374dadde854e069f09662a862f80dac19c6"
+    },
+    {
+      "id": "rainbow",
+      "file": "rainbow.png",
+      "source": "https://raw.githubusercontent.com/GekidoLukas/showyouridentity/main/common/src/main/resources/assets/showyouridentity/textures/font/rainbow_flag.png",
+      "sha256": "5a208256570dca116b6505066f3d4ecd2788a6c8ea130d441fa543b0b33a3924"
+    },
+    {
+      "id": "sapiosexual",
+      "file": "sapiosexual.png",
+      "source": "https://raw.githubusercontent.com/GekidoLukas/showyouridentity/main/common/src/main/resources/assets/showyouridentity/textures/font/sapiosexual_flag.png",
+      "sha256": "844a4d38bb5366abcf981ad60a3e0125c9045d21e26482c1df047b6f4aba5d77"
+    },
+    {
+      "id": "sapphic",
+      "file": "sapphic.png",
+      "source": "https://raw.githubusercontent.com/GekidoLukas/showyouridentity/main/common/src/main/resources/assets/showyouridentity/textures/font/sapphic_flag.png",
+      "sha256": "ede5f37f5cc13b576ff1ed1005da532d93d406fcd967e40283641de2400e70f1"
+    },
+    {
+      "id": "straight_ally",
+      "file": "straight_ally.png",
+      "source": "https://raw.githubusercontent.com/GekidoLukas/showyouridentity/main/common/src/main/resources/assets/showyouridentity/textures/font/straight_ally_flag.png",
+      "sha256": "30f84d87783915963cf68ff83f77035101603b621ea550bfc125d073caf5008c"
+    },
+    {
+      "id": "trans_ally",
+      "file": "trans_ally.png",
+      "source": "https://raw.githubusercontent.com/GekidoLukas/showyouridentity/main/common/src/main/resources/assets/showyouridentity/textures/font/trans_ally_flag.png",
+      "sha256": "b87a8a5d37c8adcfa921fb60b80330b2302dc077894a8c75acbc1f19868a87ce"
+    },
+    {
+      "id": "transfem",
+      "file": "transfem.png",
+      "source": "https://raw.githubusercontent.com/GekidoLukas/showyouridentity/main/common/src/main/resources/assets/showyouridentity/textures/font/transfem_flag.png",
+      "sha256": "d7425023a48ce699d07623ae7045cc987f0243dd3c7861136a781abab342b3f5"
+    },
+    {
+      "id": "transgender",
+      "file": "transgender.png",
+      "source": "https://raw.githubusercontent.com/GekidoLukas/showyouridentity/main/common/src/main/resources/assets/showyouridentity/textures/font/transgender_flag.png",
+      "sha256": "0a4b46c51b33f4038a84f459430d55fa22496e49b36ec1f1a78cb0620f7df8ea"
+    },
+    {
+      "id": "transmasc",
+      "file": "transmasc.png",
+      "source": "https://raw.githubusercontent.com/GekidoLukas/showyouridentity/main/common/src/main/resources/assets/showyouridentity/textures/font/transmasc_flag.png",
+      "sha256": "0c83984041eaf1d85695cd248adc73934c79edcf4e0f225e3a1fda12977673ce"
+    },
+    {
+      "id": "uranic",
+      "file": "uranic.png",
+      "source": "https://raw.githubusercontent.com/GekidoLukas/showyouridentity/main/common/src/main/resources/assets/showyouridentity/textures/font/uranic_flag.png",
+      "sha256": "b70fd96839ea40a69ffdd39d0fba96f6bb44e9044aa986edce308ffe2880404c"
+    }
+  ],
+  "notice": "Source repository did not include a license file at inspection. No source code, font mappings, mixins, or nameplate renderers were imported. Original owners retain their rights."
+}

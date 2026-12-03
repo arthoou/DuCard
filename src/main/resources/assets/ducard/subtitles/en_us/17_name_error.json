@@ -1,0 +1,179 @@
+{
+  "durationSeconds": 3.395958,
+  "mouthAnalysis": "RMS, 40 ms windows",
+  "captionTiming": "voiced-energy-proportional estimate; aligned by equivalent sentence where available",
+  "mouth": [
+    {
+      "start": 0.0,
+      "end": 0.12,
+      "open": false
+    },
+    {
+      "start": 0.12,
+      "end": 0.92,
+      "open": true
+    },
+    {
+      "start": 0.92,
+      "end": 1.0,
+      "open": false
+    },
+    {
+      "start": 1.0,
+      "end": 1.08,
+      "open": true
+    },
+    {
+      "start": 1.08,
+      "end": 1.12,
+      "open": false
+    },
+    {
+      "start": 1.12,
+      "end": 1.44,
+      "open": true
+    },
+    {
+      "start": 1.44,
+      "end": 1.56,
+      "open": false
+    },
+    {
+      "start": 1.56,
+      "end": 1.76,
+      "open": true
+    },
+    {
+      "start": 1.76,
+      "end": 1.8,
+      "open": false
+    },
+    {
+      "start": 1.8,
+      "end": 2.04,
+      "open": true
+    },
+    {
+      "start": 2.04,
+      "end": 2.12,
+      "open": false
+    },
+    {
+      "start": 2.12,
+      "end": 2.56,
+      "open": true
+    },
+    {
+      "start": 2.56,
+      "end": 2.6,
+      "open": false
+    },
+    {
+      "start": 2.6,
+      "end": 2.72,
+      "open": true
+    },
+    {
+      "start": 2.72,
+      "end": 2.76,
+      "open": false
+    },
+    {
+      "start": 2.76,
+      "end": 3.36,
+      "open": true
+    },
+    {
+      "start": 3.36,
+      "end": 3.395958,
+      "open": false
+    }
+  ],
+  "captions": {
+    "en_us": [
+      {
+        "start": 0,
+        "end": 1.604444,
+        "text": "Please enter your fictional"
+      },
+      {
+        "start": 1.604444,
+        "end": 3.048889,
+        "text": "character's full name to"
+      },
+      {
+        "start": 3.048889,
+        "end": 3.395958,
+        "text": "continue."
+      }
+    ],
+    "pt_br": [
+      {
+        "start": 0,
+        "end": 1.36,
+        "text": "Digite o nome completo"
+      },
+      {
+        "start": 1.36,
+        "end": 2.8,
+        "text": "do seu personagem fictício"
+      },
+      {
+        "start": 2.8,
+        "end": 3.395958,
+        "text": "para continuar."
+      }
+    ],
+    "es_es": [
+      {
+        "start": 0,
+        "end": 1.36,
+        "text": "Introduce el nombre completo"
+      },
+      {
+        "start": 1.36,
+        "end": 2.8,
+        "text": "de tu personaje ficticio"
+      },
+      {
+        "start": 2.8,
+        "end": 3.395958,
+        "text": "para continuar."
+      }
+    ],
+    "fr_fr": [
+      {
+        "start": 0,
+        "end": 1.36,
+        "text": "Saisis le nom complet"
+      },
+      {
+        "start": 1.36,
+        "end": 2.8,
+        "text": "de ton personnage fictif"
+      },
+      {
+        "start": 2.8,
+        "end": 3.395958,
+        "text": "pour continuer."
+      }
+    ],
+    "de_de": [
+      {
+        "start": 0,
+        "end": 1.36,
+        "text": "Gib den vollständigen Namen"
+      },
+      {
+        "start": 1.36,
+        "end": 2.8,
+        "text": "deines erfundenen Charakters ein,"
+      },
+      {
+        "start": 2.8,
+        "end": 3.395958,
+        "text": "um fortzufahren."
+      }
+    ]
+  }
+}

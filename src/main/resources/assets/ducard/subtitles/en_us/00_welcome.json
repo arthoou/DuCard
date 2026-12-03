@@ -1,0 +1,304 @@
+{
+  "durationSeconds": 7.131458,
+  "mouthAnalysis": "RMS, 40 ms windows",
+  "captionTiming": "voiced-energy-proportional estimate; aligned by equivalent sentence where available",
+  "mouth": [
+    {
+      "start": 0.0,
+      "end": 0.08,
+      "open": false
+    },
+    {
+      "start": 0.08,
+      "end": 0.44,
+      "open": true
+    },
+    {
+      "start": 0.44,
+      "end": 0.52,
+      "open": false
+    },
+    {
+      "start": 0.52,
+      "end": 0.76,
+      "open": true
+    },
+    {
+      "start": 0.76,
+      "end": 1.2,
+      "open": false
+    },
+    {
+      "start": 1.2,
+      "end": 1.48,
+      "open": true
+    },
+    {
+      "start": 1.48,
+      "end": 1.52,
+      "open": false
+    },
+    {
+      "start": 1.52,
+      "end": 2.4,
+      "open": true
+    },
+    {
+      "start": 2.4,
+      "end": 2.84,
+      "open": false
+    },
+    {
+      "start": 2.84,
+      "end": 3.2,
+      "open": true
+    },
+    {
+      "start": 3.2,
+      "end": 3.28,
+      "open": false
+    },
+    {
+      "start": 3.28,
+      "end": 3.44,
+      "open": true
+    },
+    {
+      "start": 3.44,
+      "end": 3.68,
+      "open": false
+    },
+    {
+      "start": 3.68,
+      "end": 4.24,
+      "open": true
+    },
+    {
+      "start": 4.24,
+      "end": 4.32,
+      "open": false
+    },
+    {
+      "start": 4.32,
+      "end": 4.48,
+      "open": true
+    },
+    {
+      "start": 4.48,
+      "end": 4.52,
+      "open": false
+    },
+    {
+      "start": 4.52,
+      "end": 4.96,
+      "open": true
+    },
+    {
+      "start": 4.96,
+      "end": 5.04,
+      "open": false
+    },
+    {
+      "start": 5.04,
+      "end": 5.6,
+      "open": true
+    },
+    {
+      "start": 5.6,
+      "end": 5.68,
+      "open": false
+    },
+    {
+      "start": 5.68,
+      "end": 6.12,
+      "open": true
+    },
+    {
+      "start": 6.12,
+      "end": 6.2,
+      "open": false
+    },
+    {
+      "start": 6.2,
+      "end": 7.0,
+      "open": true
+    },
+    {
+      "start": 7.0,
+      "end": 7.131458,
+      "open": false
+    }
+  ],
+  "captions": {
+    "en_us": [
+      {
+        "start": 0,
+        "end": 0.711579,
+        "text": "Hey there!"
+      },
+      {
+        "start": 0.711579,
+        "end": 2.294737,
+        "text": "Welcome to the server!"
+      },
+      {
+        "start": 2.294737,
+        "end": 4.157895,
+        "text": "I'm Ducky, and I'll"
+      },
+      {
+        "start": 4.157895,
+        "end": 5.461053,
+        "text": "help you get everything"
+      },
+      {
+        "start": 5.461053,
+        "end": 6.724211,
+        "text": "ready before your adventure"
+      },
+      {
+        "start": 6.724211,
+        "end": 7.131458,
+        "text": "begins."
+      }
+    ],
+    "pt_br": [
+      {
+        "start": 0,
+        "end": 0.711579,
+        "text": "Olá!"
+      },
+      {
+        "start": 0.711579,
+        "end": 2.294737,
+        "text": "Boas-vindas ao servidor!"
+      },
+      {
+        "start": 2.294737,
+        "end": 3.898328,
+        "text": "Eu sou o Ducky"
+      },
+      {
+        "start": 3.898328,
+        "end": 4.86192,
+        "text": "e vou ajudar você"
+      },
+      {
+        "start": 4.86192,
+        "end": 5.865511,
+        "text": "a deixar tudo pronto"
+      },
+      {
+        "start": 5.865511,
+        "end": 6.789102,
+        "text": "antes de começar sua"
+      },
+      {
+        "start": 6.789102,
+        "end": 7.131458,
+        "text": "aventura."
+      }
+    ],
+    "es_es": [
+      {
+        "start": 0,
+        "end": 0.711579,
+        "text": "¡Hola!"
+      },
+      {
+        "start": 0.711579,
+        "end": 1.927018,
+        "text": "¡Te doy la bienvenida"
+      },
+      {
+        "start": 1.927018,
+        "end": 2.294737,
+        "text": "al servidor!"
+      },
+      {
+        "start": 2.294737,
+        "end": 4.079098,
+        "text": "Soy Ducky y te"
+      },
+      {
+        "start": 4.079098,
+        "end": 5.303459,
+        "text": "ayudaré a prepararlo todo"
+      },
+      {
+        "start": 5.303459,
+        "end": 6.48782,
+        "text": "antes de que empiece"
+      },
+      {
+        "start": 6.48782,
+        "end": 7.131458,
+        "text": "tu aventura."
+      }
+    ],
+    "fr_fr": [
+      {
+        "start": 0,
+        "end": 0.711579,
+        "text": "Salut !"
+      },
+      {
+        "start": 0.711579,
+        "end": 2.074105,
+        "text": "Bienvenue sur le serveur"
+      },
+      {
+        "start": 2.074105,
+        "end": 2.294737,
+        "text": "!"
+      },
+      {
+        "start": 2.294737,
+        "end": 3.951053,
+        "text": "Moi, c'est Ducky, et"
+      },
+      {
+        "start": 3.951053,
+        "end": 5.047368,
+        "text": "je vais t'aider à"
+      },
+      {
+        "start": 5.047368,
+        "end": 6.023684,
+        "text": "tout préparer avant le"
+      },
+      {
+        "start": 6.023684,
+        "end": 7.131458,
+        "text": "début de ton aventure."
+      }
+    ],
+    "de_de": [
+      {
+        "start": 0,
+        "end": 0.711579,
+        "text": "Hallo!"
+      },
+      {
+        "start": 0.711579,
+        "end": 2.294737,
+        "text": "Willkommen auf dem Server!"
+      },
+      {
+        "start": 2.294737,
+        "end": 4.329825,
+        "text": "Ich bin Ducky und"
+      },
+      {
+        "start": 4.329825,
+        "end": 5.724912,
+        "text": "helfe dir, alles vorzubereiten,"
+      },
+      {
+        "start": 5.724912,
+        "end": 7.131458,
+        "text": "bevor dein Abenteuer beginnt."
+      }
+    ]
+  }
+}

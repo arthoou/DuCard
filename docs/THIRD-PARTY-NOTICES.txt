@@ -1,0 +1,15 @@
+Ducky closed/open textures: local Ducky AI assets, images only, at the user’s request.
+No AI or conversation code was copied.
+
+Pride flags: GekidoLukas/showyouridentity, all 32 flag PNGs only.
+Source: https://github.com/GekidoLukas/showyouridentity
+Individual sources and SHA-256 hashes: assets/ducard/asset-provenance.json.
+The inspected source tree did not contain a license. Original rights are retained.
+No font mappings, mixins, nameplate, TAB, chat, pronoun-rendering or networking code was imported.
+
+Country flag PNGs: converted from lipis/flag-icons (4:3 SVG), MIT.
+The complete MIT license is included in COUNTRY-FLAGS-LICENSE.txt and META-INF.
+Gender icons: original geometric fallback icons created for DuCard, replaceable PNGs.
+
+Language flags (assets/ducard/textures/flags/languages): the same 4:3 flat flag set used by the NEXEL mod
+(flag-icons via FlagCDN, MIT; Esperanto flag public domain). See LANGUAGE-FLAGS-ATTRIBUTION.txt.

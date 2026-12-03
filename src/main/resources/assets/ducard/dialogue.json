@@ -1,0 +1,315 @@
+{
+  "schemaVersion": 1,
+  "status": "approved_english_audio_translated_ui_and_subtitles",
+  "fallback": "en_us",
+  "initialNarration": [
+    "00_welcome",
+    "01_select_language",
+    "02_subtitle_language"
+  ],
+  "voiceSource": "/home/arthu/Documentos/codex & claude/minecraft/neoforge/1211/DuTTS/src/main/java/com/dutts/server/DuTtsPresetResolver.java",
+  "voices": {
+    "en_us": {
+      "provider": "Amazon Polly",
+      "duttsVoiceName": "Amazon US English (Salli)",
+      "voiceId": "Salli",
+      "pitch": "medium",
+      "rate": "medium",
+      "volume": "default",
+      "duttsPreset": "MODE_FEMININE_2",
+      "sourceConstant": "ENGLISH_SALLI"
+    }
+  },
+  "lines": [
+    {
+      "id": "00_welcome",
+      "text": {
+        "en_us": "Hey there! Welcome to the server! I'm Ducky, and I'll help you get everything ready before your adventure begins.",
+        "pt_br": "Olá! Boas-vindas ao servidor! Eu sou o Ducky e vou ajudar você a deixar tudo pronto antes de começar sua aventura.",
+        "es_es": "¡Hola! ¡Te doy la bienvenida al servidor! Soy Ducky y te ayudaré a prepararlo todo antes de que empiece tu aventura.",
+        "fr_fr": "Salut ! Bienvenue sur le serveur ! Moi, c'est Ducky, et je vais t'aider à tout préparer avant le début de ton aventure.",
+        "de_de": "Hallo! Willkommen auf dem Server! Ich bin Ducky und helfe dir, alles vorzubereiten, bevor dein Abenteuer beginnt."
+      },
+      "narration": "en_us",
+      "initialEnglishOnly": true
+    },
+    {
+      "id": "01_select_language",
+      "text": {
+        "en_us": "First things first, what language do you speak? I'll use your choice to set up NEXEL and the language of this interface.",
+        "pt_br": "Antes de tudo, que idioma você fala? Vou usar sua escolha para configurar o NEXEL e o idioma desta interface.",
+        "es_es": "Antes de nada, ¿qué idioma hablas? Usaré tu elección para configurar NEXEL y el idioma de esta interfaz.",
+        "fr_fr": "Pour commencer, quelle langue parles-tu ? J'utiliserai ton choix pour configurer NEXEL et la langue de cette interface.",
+        "de_de": "Zuerst einmal: Welche Sprache sprichst du? Mit deiner Auswahl richte ich NEXEL und die Sprache dieser Oberfläche ein."
+      },
+      "narration": "en_us",
+      "initialEnglishOnly": true
+    },
+    {
+      "id": "02_subtitle_language",
+      "text": {
+        "en_us": "And what language would you like your subtitles to be displayed in? It can be different from the language you speak.",
+        "pt_br": "E em que idioma você gostaria de ver as legendas? Pode ser diferente do idioma que você fala.",
+        "es_es": "¿Y en qué idioma te gustaría ver los subtítulos? Puede ser distinto del idioma que hablas.",
+        "fr_fr": "Et dans quelle langue aimerais-tu voir les sous-titres ? Elle peut être différente de la langue que tu parles.",
+        "de_de": "Und in welcher Sprache möchtest du die Untertitel sehen? Das kann eine andere Sprache sein als die, die du sprichst."
+      },
+      "narration": "en_us",
+      "initialEnglishOnly": true
+    },
+    {
+      "id": "03_character_name",
+      "text": {
+        "en_us": "Let's create your roleplay character! These questions are about your fictional character, not about you in real life. What's your character's full name?",
+        "pt_br": "Vamos criar seu personagem de roleplay! Estas perguntas são sobre o seu personagem fictício, não sobre você na vida real. Qual é o nome completo do seu personagem?",
+        "es_es": "¡Vamos a crear tu personaje de rol! Estas preguntas son sobre tu personaje ficticio, no sobre ti en la vida real. ¿Cuál es el nombre completo de tu personaje?",
+        "fr_fr": "Créons ton personnage de jeu de rôle ! Ces questions concernent ton personnage fictif, pas toi dans la vie réelle. Quel est le nom complet de ton personnage ?",
+        "de_de": "Lass uns deinen Rollenspielcharakter erstellen! Diese Fragen beziehen sich auf deine erfundene Figur, nicht auf dich im echten Leben. Wie lautet der vollständige Name deines Charakters?"
+      },
+      "narration": "en_us",
+      "initialEnglishOnly": false
+    },
+    {
+      "id": "04_character_age",
+      "text": {
+        "en_us": "How old is your character? Enter their age using numbers.",
+        "pt_br": "Quantos anos tem o seu personagem? Digite a idade usando números.",
+        "es_es": "¿Cuántos años tiene tu personaje? Introduce su edad con números.",
+        "fr_fr": "Quel âge a ton personnage ? Saisis son âge en chiffres.",
+        "de_de": "Wie alt ist dein Charakter? Gib das Alter in Ziffern ein."
+      },
+      "narration": "en_us",
+      "initialEnglishOnly": false
+    },
+    {
+      "id": "05_character_gender",
+      "text": {
+        "en_us": "What is your character's gender? Choose male, female, or prefer not to say.",
+        "pt_br": "Qual é o gênero do seu personagem? Escolha masculino, feminino ou prefiro não informar.",
+        "es_es": "¿Cuál es el género de tu personaje? Elige masculino, femenino o prefiero no decirlo.",
+        "fr_fr": "Quel est le genre de ton personnage ? Choisis masculin, féminin ou je préfère ne pas répondre.",
+        "de_de": "Welches Geschlecht hat dein Charakter? Wähle männlich, weiblich oder keine Angabe."
+      },
+      "narration": "en_us",
+      "initialEnglishOnly": false
+    },
+    {
+      "id": "06_character_pronouns",
+      "text": {
+        "en_us": "Which pronouns does your character use? Choose an option or write your own. You can also prefer not to say.",
+        "pt_br": "Quais pronomes o seu personagem usa? Escolha uma opção ou escreva os seus. Você também pode preferir não informar.",
+        "es_es": "¿Qué pronombres usa tu personaje? Elige una opción o escribe los que quieras. También puedes preferir no decirlo.",
+        "fr_fr": "Quels pronoms ton personnage utilise-t-il ? Choisis une option ou écris les tiens. Tu peux aussi préférer ne pas répondre.",
+        "de_de": "Welche Pronomen verwendet dein Charakter? Wähle eine Option oder trage eigene ein. Du kannst auch keine Angabe machen."
+      },
+      "narration": "en_us",
+      "initialEnglishOnly": false
+    },
+    {
+      "id": "07_character_sexuality",
+      "text": {
+        "en_us": "Would you like to choose your character's sexuality? This is optional. Choose a flag, enter another option, or prefer not to say.",
+        "pt_br": "Você quer escolher a sexualidade do seu personagem? Essa informação é opcional. Escolha uma bandeira, escreva outra opção ou prefira não informar.",
+        "es_es": "¿Quieres elegir la orientación sexual de tu personaje? Es opcional. Elige una bandera, escribe otra opción o indica que prefieres no decirlo.",
+        "fr_fr": "Veux-tu choisir l'orientation sexuelle de ton personnage ? C'est facultatif. Choisis un drapeau, indique une autre option ou préfère ne pas répondre.",
+        "de_de": "Möchtest du die sexuelle Orientierung deines Charakters auswählen? Diese Angabe ist freiwillig. Wähle eine Flagge, trage eine andere Option ein oder mache keine Angabe."
+      },
+      "narration": "en_us",
+      "initialEnglishOnly": false
+    },
+    {
+      "id": "08_character_nationality",
+      "text": {
+        "en_us": "What is your character's nationality? Search for a country and choose its flag. This choice is independent of the language you speak.",
+        "pt_br": "Qual é a nacionalidade do seu personagem? Pesquise um país e escolha a bandeira dele. Essa escolha é independente do idioma que você fala.",
+        "es_es": "¿Cuál es la nacionalidad de tu personaje? Busca un país y elige su bandera. Esta elección es independiente del idioma que hablas.",
+        "fr_fr": "Quelle est la nationalité de ton personnage ? Recherche un pays et choisis son drapeau. Ce choix est indépendant de la langue que tu parles.",
+        "de_de": "Welche Nationalität hat dein Charakter? Suche nach einem Land und wähle seine Flagge. Diese Auswahl ist unabhängig von der Sprache, die du sprichst."
+      },
+      "narration": "en_us",
+      "initialEnglishOnly": false
+    },
+    {
+      "id": "09_character_photo",
+      "text": {
+        "en_us": "Let's take your character's photo! Rotate the preview, adjust the framing and zoom, then capture it. You can retake it as many times as you like.",
+        "pt_br": "Vamos tirar a foto do seu personagem! Gire a prévia, ajuste o enquadramento e o zoom e faça a captura. Você pode tirar outra foto quantas vezes quiser.",
+        "es_es": "¡Vamos a hacerle una foto a tu personaje! Gira la vista previa, ajusta el encuadre y el zoom y haz la captura. Puedes repetirla tantas veces como quieras.",
+        "fr_fr": "Prenons ton personnage en photo ! Fais pivoter l'aperçu, ajuste le cadrage et le zoom, puis prends la photo. Tu peux recommencer autant de fois que tu veux.",
+        "de_de": "Machen wir ein Foto von deinem Charakter! Drehe die Vorschau, passe den Bildausschnitt und den Zoom an und mache die Aufnahme. Du kannst das Foto beliebig oft wiederholen."
+      },
+      "narration": "en_us",
+      "initialEnglishOnly": false
+    },
+    {
+      "id": "10_character_review",
+      "text": {
+        "en_us": "Here's your DuCard! Check your character's details and photo. You can go back and edit anything before you confirm.",
+        "pt_br": "Aqui está o seu DuCard! Confira os dados e a foto do seu personagem. Você pode voltar e editar qualquer informação antes de confirmar.",
+        "es_es": "¡Aquí tienes tu DuCard! Revisa los datos y la foto de tu personaje. Puedes volver y editar cualquier información antes de confirmar.",
+        "fr_fr": "Voici ta DuCard ! Vérifie les informations et la photo de ton personnage. Tu peux revenir en arrière et tout modifier avant de confirmer.",
+        "de_de": "Hier ist deine DuCard! Prüfe die Angaben und das Foto deines Charakters. Du kannst vor der Bestätigung zurückgehen und alles bearbeiten."
+      },
+      "narration": "en_us",
+      "initialEnglishOnly": false
+    },
+    {
+      "id": "11_setup_complete",
+      "text": {
+        "en_us": "Everything is ready! Your character has been created, and you're all set to begin your adventure. Have fun, and I'll see you around!",
+        "pt_br": "Tudo pronto! Seu personagem foi criado e você já pode começar sua aventura. Divirta-se e a gente se vê por aí!",
+        "es_es": "¡Todo listo! Tu personaje ya está creado y puedes comenzar tu aventura. ¡Diviértete y nos vemos por ahí!",
+        "fr_fr": "Tout est prêt ! Ton personnage est créé et tu peux commencer ton aventure. Amuse-toi bien, et à bientôt !",
+        "de_de": "Alles ist bereit! Dein Charakter ist erstellt und dein Abenteuer kann beginnen. Viel Spaß und bis bald!"
+      },
+      "narration": "en_us",
+      "initialEnglishOnly": false
+    },
+    {
+      "id": "12_character_extras",
+      "text": {
+        "en_us": "Want to add a little more to your character? Nickname, occupation, personality, biography, and backstory are optional. You can leave them blank and continue.",
+        "pt_br": "Quer acrescentar algo ao seu personagem? Apelido, ocupação, personalidade, biografia e história são opcionais. Você pode deixar tudo em branco e continuar.",
+        "es_es": "¿Quieres añadir algo más a tu personaje? El apodo, la ocupación, la personalidad, la biografía y su historia son opcionales. Puedes dejarlos en blanco y continuar.",
+        "fr_fr": "Tu veux ajouter quelques détails à ton personnage ? Le surnom, le métier, la personnalité, la biographie et l'histoire sont facultatifs. Tu peux laisser ces champs vides et continuer.",
+        "de_de": "Möchtest du deinem Charakter noch ein paar Details geben? Spitzname, Beruf, Persönlichkeit, Biografie und Hintergrundgeschichte sind freiwillig. Du kannst die Felder leer lassen und fortfahren."
+      },
+      "narration": "en_us",
+      "initialEnglishOnly": false
+    },
+    {
+      "id": "13_privacy",
+      "text": {
+        "en_us": "You choose what other players can see on your card. Review the visibility of each field. No flags or pronouns will appear above your character.",
+        "pt_br": "Você escolhe o que outros jogadores podem ver na sua ficha. Confira a visibilidade de cada campo. Nenhuma bandeira ou pronome vai aparecer acima do seu personagem.",
+        "es_es": "Tú eliges lo que los demás jugadores pueden ver en tu ficha. Revisa la visibilidad de cada campo. No aparecerán banderas ni pronombres encima de tu personaje.",
+        "fr_fr": "C'est toi qui choisis ce que les autres joueurs peuvent voir sur ta fiche. Vérifie la visibilité de chaque champ. Aucun drapeau ni pronom n'apparaîtra au-dessus de ton personnage.",
+        "de_de": "Du entscheidest, was andere Spieler auf deiner Karte sehen können. Prüfe die Sichtbarkeit jedes Feldes. Über deinem Charakter werden keine Flaggen oder Pronomen angezeigt."
+      },
+      "narration": "en_us",
+      "initialEnglishOnly": false
+    },
+    {
+      "id": "14_resume",
+      "text": {
+        "en_us": "Welcome back! I've saved your progress. Let's continue where you left off.",
+        "pt_br": "Que bom ver você de novo! Seu progresso está salvo. Vamos continuar de onde você parou.",
+        "es_es": "¡Qué bien verte de nuevo! He guardado tu progreso. Vamos a seguir donde lo dejaste.",
+        "fr_fr": "Content de te revoir ! Ta progression est sauvegardée. Reprenons là où tu t'étais arrêté.",
+        "de_de": "Schön, dass du wieder da bist! Dein Fortschritt ist gespeichert. Machen wir dort weiter, wo du aufgehört hast."
+      },
+      "narration": "en_us",
+      "initialEnglishOnly": false
+    },
+    {
+      "id": "15_photo_saved",
+      "text": {
+        "en_us": "Looking good! Your photo is ready. You can keep it or take another one.",
+        "pt_br": "Ficou ótimo! Sua foto está pronta. Você pode ficar com ela ou tirar outra.",
+        "es_es": "¡Ha quedado genial! Tu foto está lista. Puedes quedártela o hacer otra.",
+        "fr_fr": "Super ! Ta photo est prête. Tu peux la garder ou en prendre une autre.",
+        "de_de": "Sieht gut aus! Dein Foto ist fertig. Du kannst es behalten oder ein neues machen."
+      },
+      "narration": "en_us",
+      "initialEnglishOnly": false
+    },
+    {
+      "id": "16_profile_saved",
+      "text": {
+        "en_us": "Your changes have been saved. You can open your DuCard again whenever you like.",
+        "pt_br": "Suas alterações foram salvas. Você pode abrir seu DuCard de novo quando quiser.",
+        "es_es": "Tus cambios se han guardado. Puedes volver a abrir tu DuCard cuando quieras.",
+        "fr_fr": "Tes modifications sont sauvegardées. Tu peux rouvrir ta DuCard quand tu veux.",
+        "de_de": "Deine Änderungen wurden gespeichert. Du kannst deine DuCard jederzeit wieder öffnen."
+      },
+      "narration": "en_us",
+      "initialEnglishOnly": false
+    },
+    {
+      "id": "17_name_error",
+      "text": {
+        "en_us": "Please enter your fictional character's full name to continue.",
+        "pt_br": "Digite o nome completo do seu personagem fictício para continuar.",
+        "es_es": "Introduce el nombre completo de tu personaje ficticio para continuar.",
+        "fr_fr": "Saisis le nom complet de ton personnage fictif pour continuer.",
+        "de_de": "Gib den vollständigen Namen deines erfundenen Charakters ein, um fortzufahren."
+      },
+      "narration": "en_us",
+      "initialEnglishOnly": false
+    },
+    {
+      "id": "18_age_error",
+      "text": {
+        "en_us": "Please enter a valid age using numbers, from zero to nine thousand nine hundred and ninety-nine.",
+        "pt_br": "Digite uma idade válida usando números, de zero a nove mil novecentos e noventa e nove.",
+        "es_es": "Introduce una edad válida con números, entre cero y nueve mil novecientos noventa y nueve.",
+        "fr_fr": "Saisis un âge valide en chiffres, entre zéro et neuf mille neuf cent quatre-vingt-dix-neuf.",
+        "de_de": "Gib ein gültiges Alter in Ziffern ein, von null bis neuntausendneunhundertneunundneunzig."
+      },
+      "narration": "en_us",
+      "initialEnglishOnly": false
+    },
+    {
+      "id": "19_field_error",
+      "text": {
+        "en_us": "This text is a little too long. Please shorten it to fit the limit shown on screen.",
+        "pt_br": "Esse texto ficou um pouco longo. Encurte para respeitar o limite indicado na tela.",
+        "es_es": "Este texto es un poco largo. Acórtalo para respetar el límite que aparece en pantalla.",
+        "fr_fr": "Ce texte est un peu trop long. Raccourcis-le pour respecter la limite indiquée à l'écran.",
+        "de_de": "Dieser Text ist etwas zu lang. Kürze ihn bitte auf die angezeigte Länge."
+      },
+      "narration": "en_us",
+      "initialEnglishOnly": false
+    },
+    {
+      "id": "20_nexel_unavailable",
+      "text": {
+        "en_us": "NEXEL isn't installed, so I couldn't apply its language settings automatically. You can still finish creating your character here.",
+        "pt_br": "O NEXEL não está instalado, então não consegui aplicar as configurações de idioma dele automaticamente. Você pode terminar de criar seu personagem normalmente.",
+        "es_es": "NEXEL no está instalado, así que no he podido aplicar sus ajustes de idioma automáticamente. Puedes terminar de crear tu personaje con normalidad.",
+        "fr_fr": "NEXEL n'est pas installé, je n'ai donc pas pu appliquer ses réglages de langue automatiquement. Tu peux quand même terminer la création de ton personnage.",
+        "de_de": "NEXEL ist nicht installiert, deshalb konnte ich seine Spracheinstellungen nicht automatisch übernehmen. Du kannst deinen Charakter trotzdem ganz normal fertigstellen."
+      },
+      "narration": "en_us",
+      "initialEnglishOnly": false
+    },
+    {
+      "id": "21_languages_ready",
+      "text": {
+        "en_us": "Great! Your language settings are ready. I'll keep speaking English, while the interface and subtitles follow the languages you chose.",
+        "pt_br": "Ótimo! Suas configurações de idioma estão prontas. Vou continuar falando em inglês, enquanto a interface e as legendas seguem os idiomas que você escolheu.",
+        "es_es": "¡Genial! Tus ajustes de idioma están listos. Seguiré hablando en inglés, mientras la interfaz y los subtítulos usarán los idiomas que has elegido.",
+        "fr_fr": "Parfait ! Tes réglages de langue sont prêts. Je continuerai à parler anglais, tandis que l'interface et les sous-titres suivront les langues choisies.",
+        "de_de": "Super! Deine Spracheinstellungen sind fertig. Ich spreche weiterhin Englisch, während Oberfläche und Untertitel die von dir gewählten Sprachen verwenden."
+      },
+      "narration": "en_us",
+      "initialEnglishOnly": false
+    },
+    {
+      "id": "22_country_help",
+      "text": {
+        "en_us": "Choose the nationality of your fictional character. It doesn't need to match yours, and I'll never choose it based on your language.",
+        "pt_br": "Escolha a nacionalidade do seu personagem fictício. Ela não precisa ser igual à sua, e eu nunca vou escolher com base no seu idioma.",
+        "es_es": "Elige la nacionalidad de tu personaje ficticio. No tiene por qué coincidir con la tuya y nunca la elegiré a partir de tu idioma.",
+        "fr_fr": "Choisis la nationalité de ton personnage fictif. Elle n'a pas besoin d'être la même que la tienne, et je ne la choisirai jamais d'après ta langue.",
+        "de_de": "Wähle die Nationalität deines erfundenen Charakters. Sie muss nicht deiner eigenen entsprechen und ich werde sie niemals anhand deiner Sprache auswählen."
+      },
+      "narration": "en_us",
+      "initialEnglishOnly": false
+    },
+    {
+      "id": "23_privacy_saved",
+      "text": {
+        "en_us": "Your privacy settings have been saved. Other players will only see the fields you chose to share.",
+        "pt_br": "Suas configurações de privacidade foram salvas. Outros jogadores só vão ver os campos que você escolheu compartilhar.",
+        "es_es": "Tus ajustes de privacidad se han guardado. Los demás jugadores solo verán los campos que hayas decidido compartir.",
+        "fr_fr": "Tes réglages de confidentialité sont sauvegardés. Les autres joueurs ne verront que les champs que tu as choisi de partager.",
+        "de_de": "Deine Datenschutzeinstellungen wurden gespeichert. Andere Spieler sehen nur die Felder, die du zum Teilen ausgewählt hast."
+      },
+      "narration": "en_us",
+      "initialEnglishOnly": false
+    }
+  ],
+  "privacy": "Only predefined dialogue may be submitted for synthesis. Never synthesize player input.",
+  "narrationPolicy": "always_english"
+}

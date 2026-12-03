@@ -1,0 +1,194 @@
+{
+  "dutts.en_us.00_welcome": {
+    "sounds": [
+      {
+        "name": "ducard:dutts/en_us/00_welcome",
+        "stream": true
+      }
+    ]
+  },
+  "dutts.en_us.01_select_language": {
+    "sounds": [
+      {
+        "name": "ducard:dutts/en_us/01_select_language",
+        "stream": true
+      }
+    ]
+  },
+  "dutts.en_us.02_subtitle_language": {
+    "sounds": [
+      {
+        "name": "ducard:dutts/en_us/02_subtitle_language",
+        "stream": true
+      }
+    ]
+  },
+  "dutts.en_us.03_character_name": {
+    "sounds": [
+      {
+        "name": "ducard:dutts/en_us/03_character_name",
+        "stream": true
+      }
+    ]
+  },
+  "dutts.en_us.04_character_age": {
+    "sounds": [
+      {
+        "name": "ducard:dutts/en_us/04_character_age",
+        "stream": true
+      }
+    ]
+  },
+  "dutts.en_us.05_character_gender": {
+    "sounds": [
+      {
+        "name": "ducard:dutts/en_us/05_character_gender",
+        "stream": true
+      }
+    ]
+  },
+  "dutts.en_us.06_character_pronouns": {
+    "sounds": [
+      {
+        "name": "ducard:dutts/en_us/06_character_pronouns",
+        "stream": true
+      }
+    ]
+  },
+  "dutts.en_us.07_character_sexuality": {
+    "sounds": [
+      {
+        "name": "ducard:dutts/en_us/07_character_sexuality",
+        "stream": true
+      }
+    ]
+  },
+  "dutts.en_us.08_character_nationality": {
+    "sounds": [
+      {
+        "name": "ducard:dutts/en_us/08_character_nationality",
+        "stream": true
+      }
+    ]
+  },
+  "dutts.en_us.09_character_photo": {
+    "sounds": [
+      {
+        "name": "ducard:dutts/en_us/09_character_photo",
+        "stream": true
+      }
+    ]
+  },
+  "dutts.en_us.10_character_review": {
+    "sounds": [
+      {
+        "name": "ducard:dutts/en_us/10_character_review",
+        "stream": true
+      }
+    ]
+  },
+  "dutts.en_us.11_setup_complete": {
+    "sounds": [
+      {
+        "name": "ducard:dutts/en_us/11_setup_complete",
+        "stream": true
+      }
+    ]
+  },
+  "dutts.en_us.12_character_extras": {
+    "sounds": [
+      {
+        "name": "ducard:dutts/en_us/12_character_extras",
+        "stream": true
+      }
+    ]
+  },
+  "dutts.en_us.13_privacy": {
+    "sounds": [
+      {
+        "name": "ducard:dutts/en_us/13_privacy",
+        "stream": true
+      }
+    ]
+  },
+  "dutts.en_us.14_resume": {
+    "sounds": [
+      {
+        "name": "ducard:dutts/en_us/14_resume",
+        "stream": true
+      }
+    ]
+  },
+  "dutts.en_us.15_photo_saved": {
+    "sounds": [
+      {
+        "name": "ducard:dutts/en_us/15_photo_saved",
+        "stream": true
+      }
+    ]
+  },
+  "dutts.en_us.16_profile_saved": {
+    "sounds": [
+      {
+        "name": "ducard:dutts/en_us/16_profile_saved",
+        "stream": true
+      }
+    ]
+  },
+  "dutts.en_us.17_name_error": {
+    "sounds": [
+      {
+        "name": "ducard:dutts/en_us/17_name_error",
+        "stream": true
+      }
+    ]
+  },
+  "dutts.en_us.18_age_error": {
+    "sounds": [
+      {
+        "name": "ducard:dutts/en_us/18_age_error",
+        "stream": true
+      }
+    ]
+  },
+  "dutts.en_us.19_field_error": {
+    "sounds": [
+      {
+        "name": "ducard:dutts/en_us/19_field_error",
+        "stream": true
+      }
+    ]
+  },
+  "dutts.en_us.20_nexel_unavailable": {
+    "sounds": [
+      {
+        "name": "ducard:dutts/en_us/20_nexel_unavailable",
+        "stream": true
+      }
+    ]
+  },
+  "dutts.en_us.21_languages_ready": {
+    "sounds": [
+      {
+        "name": "ducard:dutts/en_us/21_languages_ready",
+        "stream": true
+      }
+    ]
+  },
+  "dutts.en_us.22_country_help": {
+    "sounds": [
+      {
+        "name": "ducard:dutts/en_us/22_country_help",
+        "stream": true
+      }
+    ]
+  },
+  "dutts.en_us.23_privacy_saved": {
+    "sounds": [
+      {
+        "name": "ducard:dutts/en_us/23_privacy_saved",
+        "stream": true
+      }
+    ]
+  }
+}
