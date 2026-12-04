@@ -1,4 +1,4 @@
-DUCARD 1.0.3 — MINECRAFT 1.21.1 / NEOFORGE 21.1.228+ / JAVA 21
+DUCARD 1.0.4 — MINECRAFT 1.21.1 / NEOFORGE 21.1.228+ / JAVA 21
 Autor: arthouxyz
 
 INSTALAÇÃO
@@ -98,3 +98,10 @@ Países: flag-icons, licença MIT incluída em docs e META-INF.
 Bandeiras do Show Your Identity: origem e hashes em asset-provenance.json.
 O upstream consultado não contém arquivo de licença; os direitos originais são mantidos.
 Antes de distribuir publicamente esses assets, obtenha a permissão/licença correspondente.
+
+ESCOLHAS DE IDENTIDADE
+Gênero inclui Não binário. Pronomes e sexualidades permitem seleção múltipla.
+Clique novamente para remover uma opção; Preferir não dizer limpa a seleção.
+Os pronomes também podem ser escritos manualmente, separando opções com ponto e vírgula.
+As fichas existentes continuam válidas, sem migração de arquivo. O limite de 64 caracteres foi mantido.
+Use o mesmo build atualizado no cliente e no servidor; em lobby Paper, atualize também DuCard-Lobby.

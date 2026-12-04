@@ -96,5 +96,8 @@
   "transmasc": "Transmasculin",
   "uranic": "Uranique",
   "back_flags": "Retour aux drapeaux",
-  "options": "options"
+  "options": "options",
+  "pronouns_multiple": "Choisissez-en plusieurs ou écrivez vos pronoms ci-dessous.",
+  "selection_limit": "Limite de caractères atteinte ; retirez une option pour en ajouter.",
+  "sexuality_multiple": "Personnage fictif : choisissez plusieurs options."
 }

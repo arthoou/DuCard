@@ -3,7 +3,8 @@
 Cadastro e documento de personagem para Minecraft 1.21.1, NeoForge e Java 21.
 
 O cadastro permite definir nome, idade, nacionalidade, foto e informações
-opcionais do personagem. O jogador controla os campos da ficha pública;
+opcionais do personagem. Pronomes e sexualidades aceitam várias escolhas;
+os pronomes também podem ser escritos manualmente. O gênero inclui Não binário. O jogador controla os campos da ficha pública;
 rascunhos e versões publicadas permanecem separados.
 
 DuOS 1.10.1 pode consultar o próprio documento pelo app ID, com a foto salva,
@@ -54,3 +55,9 @@ on its next start. Keep Velocity's initial destination set to the lobby.
 Use the fresh shared profile store for production. The old test-world files
 are outside this setup. Stage all four components and check the client pack
 through Velocity before installing the gate on production.
+
+Para compilar o componente de lobby Paper, informe o JAR do AuthMe instalado:
+
+```sh
+./gradlew :lobby:build -PauthMeJar=/caminho/para/AuthMe.jar
+```

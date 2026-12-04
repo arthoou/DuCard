@@ -1,5 +1,5 @@
 {
-  "durationSeconds": 5.250625,
+  "durationSeconds": 2.0,
   "mouthAnalysis": "RMS, 40 ms windows",
   "captionTiming": "voiced-energy-proportional estimate; aligned by equivalent sentence where available",
   "mouth": [
@@ -55,77 +55,7 @@
     },
     {
       "start": 1.68,
-      "end": 2.16,
-      "open": false
-    },
-    {
-      "start": 2.16,
-      "end": 2.96,
-      "open": true
-    },
-    {
-      "start": 2.96,
-      "end": 3.28,
-      "open": false
-    },
-    {
-      "start": 3.28,
-      "end": 3.76,
-      "open": true
-    },
-    {
-      "start": 3.76,
-      "end": 4.0,
-      "open": false
-    },
-    {
-      "start": 4.0,
-      "end": 4.16,
-      "open": true
-    },
-    {
-      "start": 4.16,
-      "end": 4.24,
-      "open": false
-    },
-    {
-      "start": 4.24,
-      "end": 4.32,
-      "open": true
-    },
-    {
-      "start": 4.32,
-      "end": 4.4,
-      "open": false
-    },
-    {
-      "start": 4.4,
-      "end": 4.68,
-      "open": true
-    },
-    {
-      "start": 4.68,
-      "end": 4.72,
-      "open": false
-    },
-    {
-      "start": 4.72,
-      "end": 4.88,
-      "open": true
-    },
-    {
-      "start": 4.88,
-      "end": 4.92,
-      "open": false
-    },
-    {
-      "start": 4.92,
-      "end": 5.24,
-      "open": true
-    },
-    {
-      "start": 5.24,
-      "end": 5.250625,
+      "end": 2.0,
       "open": false
     }
   ],
@@ -138,18 +68,8 @@
       },
       {
         "start": 1.412308,
-        "end": 2.175385,
+        "end": 2.0,
         "text": "gender?"
-      },
-      {
-        "start": 2.175385,
-        "end": 3.627692,
-        "text": "Choose male, female, or"
-      },
-      {
-        "start": 3.627692,
-        "end": 5.250625,
-        "text": "prefer not to say."
       }
     ],
     "pt_br": [
@@ -160,18 +80,8 @@
       },
       {
         "start": 1.048791,
-        "end": 2.175385,
+        "end": 2.0,
         "text": "do seu personagem?"
-      },
-      {
-        "start": 2.175385,
-        "end": 4.029451,
-        "text": "Escolha masculino, feminino ou"
-      },
-      {
-        "start": 4.029451,
-        "end": 5.250625,
-        "text": "prefiro não informar."
       }
     ],
     "es_es": [
@@ -182,18 +92,8 @@
       },
       {
         "start": 1.048791,
-        "end": 2.175385,
+        "end": 2.0,
         "text": "de tu personaje?"
-      },
-      {
-        "start": 2.175385,
-        "end": 4.029451,
-        "text": "Elige masculino, femenino o"
-      },
-      {
-        "start": 4.029451,
-        "end": 5.250625,
-        "text": "prefiero no decirlo."
       }
     ],
     "fr_fr": [
@@ -204,23 +104,8 @@
       },
       {
         "start": 0.867692,
-        "end": 2.175385,
+        "end": 2.0,
         "text": "de ton personnage ?"
-      },
-      {
-        "start": 2.175385,
-        "end": 3.50188,
-        "text": "Choisis masculin, féminin ou"
-      },
-      {
-        "start": 3.50188,
-        "end": 4.988376,
-        "text": "je préfère ne pas"
-      },
-      {
-        "start": 4.988376,
-        "end": 5.250625,
-        "text": "répondre."
       }
     ],
     "de_de": [
@@ -231,19 +116,10 @@
       },
       {
         "start": 1.412308,
-        "end": 2.175385,
+        "end": 2.0,
         "text": "Charakter?"
-      },
-      {
-        "start": 2.175385,
-        "end": 4.405128,
-        "text": "Wähle männlich, weiblich oder"
-      },
-      {
-        "start": 4.405128,
-        "end": 5.250625,
-        "text": "keine Angabe."
       }
     ]
-  }
+  },
+  "edit": "Original recording trimmed to its first question at the existing sentence pause; no new synthesis."
 }

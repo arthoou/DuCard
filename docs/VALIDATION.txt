@@ -37,3 +37,9 @@ Política atual: áudio sempre en_us, independentemente de Profile.spoken.
 Interface segue o idioma falado escolhido; legendas seguem a escolha independente.
 Os campos reais do NEXEL e seus callbacks permanecem ligados às duas escolhas.
 O manifesto de áudio e os 24 arquivos OGG foram verificados na importação.
+
+DuCard 1.0.4 — seleção de identidade
+- 19 testes de unidade aprovados, incluindo preservação de fichas antigas, serialização, privacidade e remoção de seleções.
+- Build do mod NeoForge e do plugin de lobby Paper aprovado.
+- Verificação no cliente Minecraft: seleção e remoção de vários pronomes, texto personalizado, limpeza explícita no envio, várias sexualidades e gênero Não binário.
+- Seis capturas reais de interface inspecionadas.

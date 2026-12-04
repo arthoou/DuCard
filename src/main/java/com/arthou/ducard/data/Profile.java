@@ -48,7 +48,7 @@ public final class Profile {
             throw new IllegalArgumentException("Age must be between 0 and 9999");
         if (key.equals("nationality") && !v.isEmpty() && !Set.of(Locale.getISOCountries()).contains(v))
             throw new IllegalArgumentException("Invalid ISO country");
-        if (key.equals("gender") && !Set.of("", "male", "female", "private").contains(v))
+        if (key.equals("gender") && !Set.of("", "male", "female", "non_binary", "private").contains(v))
             throw new IllegalArgumentException("Invalid gender");
         return v;
     }

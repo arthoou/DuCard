@@ -143,9 +143,9 @@
     {
       "id": "05_character_gender",
       "language": "en_us",
-      "text": "What is your character's gender? Choose male, female, or prefer not to say.",
+      "text": "What is your character's gender?",
       "file": "en_us/05_character_gender.ogg",
-      "durationSeconds": 5.250625,
+      "durationSeconds": 2.0,
       "voice": {
         "provider": "Amazon Polly",
         "duttsVoiceName": "Amazon US English (Salli)",
@@ -156,15 +156,17 @@
         "duttsPreset": "MODE_FEMININE_2",
         "sourceConstant": "ENGLISH_SALLI"
       },
-      "sha256": "0bddcbc71790e471793c502af88d1738358d4599d5d1f05e327672d5c31d102a",
+      "sha256": "eec12d5de36b7eb278b300ae9d9d660cb1d58a2322dfe815670f1abf3ec5f630",
       "sourceSha256": "5f24b39eb64b75d6b50dc49eab40db98d7876b0550717ed3bfd25a5709c02920",
       "generationMethod": "TTS Tool browser MP3 export",
-      "bytes": 25490,
+      "bytes": 10615,
       "codec": "vorbis",
       "channels": 1,
       "sampleRate": 24000,
       "quality": 3,
-      "initialEnglishOnly": false
+      "initialEnglishOnly": false,
+      "previousOggSha256": "0bddcbc71790e471793c502af88d1738358d4599d5d1f05e327672d5c31d102a",
+      "edit": "Trimmed existing recording to its first question; no new synthesis."
     },
     {
       "id": "06_character_pronouns",

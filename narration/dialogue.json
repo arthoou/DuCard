@@ -84,11 +84,11 @@
     {
       "id": "05_character_gender",
       "text": {
-        "en_us": "What is your character's gender? Choose male, female, or prefer not to say.",
-        "pt_br": "Qual é o gênero do seu personagem? Escolha masculino, feminino ou prefiro não informar.",
-        "es_es": "¿Cuál es el género de tu personaje? Elige masculino, femenino o prefiero no decirlo.",
-        "fr_fr": "Quel est le genre de ton personnage ? Choisis masculin, féminin ou je préfère ne pas répondre.",
-        "de_de": "Welches Geschlecht hat dein Charakter? Wähle männlich, weiblich oder keine Angabe."
+        "en_us": "What is your character's gender?",
+        "pt_br": "Qual é o gênero do seu personagem?",
+        "es_es": "¿Cuál es el género de tu personaje?",
+        "fr_fr": "Quel est le genre de ton personnage ?",
+        "de_de": "Welches Geschlecht hat dein Charakter?"
       },
       "narration": "en_us",
       "initialEnglishOnly": false

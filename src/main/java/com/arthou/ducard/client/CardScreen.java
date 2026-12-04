@@ -2,6 +2,7 @@ package com.arthou.ducard.client;
 
 import com.arthou.ducard.DuCard;
 import com.arthou.ducard.data.Profile;
+import com.arthou.ducard.data.IdentitySelections;
 import net.minecraft.client.gui.Font;
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.network.chat.Component;
@@ -44,17 +45,22 @@ final class CardScreen extends CanvasScreen {
             String value=p.fields.get(key);
             if(value==null||value.isBlank())continue;
             g.drawString(font,UiText.get(language,key),textX,cursor,UiDraw.MUTED,false);cursor+=12;
-            value=displayValue(key,value,language);
-            int offset=0;
-            net.minecraft.resources.ResourceLocation flag=null;
-            if(key.equals("nationality"))flag=DuCard.id("textures/flags/countries/"+p.fields.get(key).toLowerCase(Locale.ROOT)+".png");
-            if(key.equals("sexuality")&&p.fields.get(key).matches("[a-z_]+")) {
-                var candidate=DuCard.id("textures/flags/pride/"+p.fields.get(key)+".png");
-                if(net.minecraft.client.Minecraft.getInstance().getResourceManager().getResource(candidate).isPresent())flag=candidate;
+            var entries=key.equals("sexuality")?IdentitySelections.values(value):List.of(value);
+            for(String entry:entries) {
+                int rowStart=cursor;
+                value=displayValue(key,entry,language);
+                int offset=0;
+                net.minecraft.resources.ResourceLocation flag=null;
+                if(key.equals("nationality"))flag=DuCard.id("textures/flags/countries/"+p.fields.get(key).toLowerCase(Locale.ROOT)+".png");
+                if(key.equals("sexuality")&&entry.matches("[a-z_]+")) {
+                    var candidate=DuCard.id("textures/flags/pride/"+entry+".png");
+                    if(net.minecraft.client.Minecraft.getInstance().getResourceManager().getResource(candidate).isPresent())flag=candidate;
+                }
+                if(flag!=null){UiDraw.texture(g,flag,textX,cursor,20,13,0xFFFFFFFF);offset=26;}
+                var lines=font.split(Component.literal(value),textW-offset);
+                for(var line:lines){g.drawString(font,line,textX+offset,cursor,UiDraw.INK,false);cursor+=11;}
+                if(flag!=null)cursor=Math.max(cursor,rowStart+15);
             }
-            if(flag!=null){UiDraw.texture(g,flag,textX,cursor,20,13,0xFFFFFFFF);offset=26;}
-            var lines=font.split(Component.literal(value),textW-offset);
-            for(var line:lines){g.drawString(font,line,textX+offset,cursor,UiDraw.INK,false);cursor+=11;}
             cursor+=10;
         }
         if(cursor==started)g.drawString(font,UiText.get(language,"empty_public"),textX,cursor,UiDraw.MUTED,false);
@@ -70,8 +76,8 @@ final class CardScreen extends CanvasScreen {
     }
     static String displayValue(String key,String value,String language) {
         if(key.equals("nationality"))return new Locale.Builder().setRegion(value).build().getDisplayCountry(Locale.forLanguageTag(language.replace('_','-')));
-        if(key.equals("pronouns")&&value.equals("any"))return "Any";
-        if(key.equals("gender")&&Set.of("male","female","private").contains(value))return UiText.get(language,value);
+        if(key.equals("pronouns"))return String.join("; ",IdentitySelections.values(value).stream().map(v->v.equals("any")?UiText.get(language,"any"):v).toList());
+        if(key.equals("gender")&&Set.of("male","female","non_binary","private").contains(value))return UiText.get(language,value);
         if(key.equals("sexuality")) {
             if(value.equals("straight"))return UiText.get(language,value);
             if(value.matches("[a-z_]+")&&net.minecraft.client.Minecraft.getInstance().getResourceManager().getResource(DuCard.id("textures/flags/pride/"+value+".png")).isPresent())return UiText.get(language,value);

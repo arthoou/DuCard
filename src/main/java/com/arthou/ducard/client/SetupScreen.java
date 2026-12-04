@@ -2,6 +2,7 @@ package com.arthou.ducard.client;
 
 import com.arthou.ducard.DuCard;
 import com.arthou.ducard.data.Profile;
+import com.arthou.ducard.data.IdentitySelections;
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.gui.components.EditBox;
 import net.minecraft.client.gui.components.MultiLineEditBox;
@@ -45,10 +46,10 @@ final class SetupScreen extends CanvasScreen {
         if(s==1||s==2)languageChoices();
         else if(s==3||s==4)textInput(s==3?"name":"age",112,211,540,35);
         else if(s==5) {
-            choices=List.of(choice("male","male","gender/male"),choice("female","female","gender/female"),choice("","private","gender/private"));
+            choices=List.of(choice("male","male","gender/male"),choice("female","female","gender/female"),choice("non_binary","non_binary","flags/pride/non_binary"),choice("","private","gender/private"));
             buildCards(false);
         }else if(s==6) {
-            choices=List.of(new Choice("He/Him","He/Him",null),new Choice("She/Her","She/Her",null),new Choice("They/Them","They/Them",null),new Choice("any","Any",null),new Choice("other","Other",null),new Choice("",tr("private"),null));
+            choices=List.of(new Choice("He/Him","He/Him",null),new Choice("She/Her","She/Her",null),new Choice("They/Them","They/Them",null),new Choice("any",tr("any"),null),new Choice("other",tr("other"),null),new Choice("",tr("private"),null));
             buildCards(false);customInput("pronouns");
         }else if(s==7) {
             prideChoices();search();buildCards(true);customInput("sexuality");
@@ -78,16 +79,16 @@ final class SetupScreen extends CanvasScreen {
         box.setMaxLength(Profile.LIMITS.get(key));box.setBordered(false);box.setTextColor(UiDraw.INK);
         box.setValue(profile.fields.getOrDefault(key,""));
         if(key.equals("age"))box.setFilter(v->v.matches("[0-9]{0,4}"));
-        box.setResponder(v->{if(v.isEmpty())profile.fields.remove(key);else profile.fields.put(key,v);changed();});
+        box.setResponder(v->{if(v.isEmpty())profile.fields.remove(key);else profile.fields.put(key,v);changed();if(key.equals("pronouns")||key.equals("sexuality"))refreshCards();});
         addRenderableWidget(box);return box;
     }
     private void customInput(String key) {
         customKey=key;
         String current=profile.fields.getOrDefault(key,"");
-        customMode=!current.isEmpty()&&choices.stream().noneMatch(c->c.id.equals(current));
+        customMode=profile.stage==7&&!current.isEmpty()&&IdentitySelections.values(current).stream().anyMatch(v->choices.stream().noneMatch(c->c.id.equals(v)));
         custom=textInput(key,122,profile.stage==7?222:351,520,20);
         custom.setHint(Component.literal(tr("custom")));
-        custom.visible=customMode;
+        custom.visible=profile.stage==6||customMode;
     }
     private void prideChoices() {
         var all=new ArrayList<Choice>();all.add(new Choice("straight",tr("straight"),null));
@@ -150,7 +151,11 @@ final class SetupScreen extends CanvasScreen {
         for(int i=0;i<cards.size();i++) {
             var b=cards.get(i);int at=page*8+i;b.visible=at<list.size()&&!(profile.stage==7&&customMode);if(!b.visible)continue;
             var c=list.get(at);b.icon=c.icon;
-            b.selected=profile.stage==11?profile.visible.contains(c.id):c.id.equals(selected()) || c.id.equals("other")&&!selected().isEmpty()&&choices.stream().noneMatch(x->x.id.equals(selected()));
+            if(profile.stage==6||profile.stage==7) {
+                String value=profile.fields.getOrDefault(profile.stage==6?"pronouns":"sexuality","");
+                b.selected=c.id.isEmpty()?IdentitySelections.values(value).isEmpty():c.id.equals("other")?
+                    IdentitySelections.values(value).stream().anyMatch(v->choices.stream().noneMatch(x->x.id.equals(v))):IdentitySelections.contains(value,c.id);
+            } else b.selected=profile.stage==11?profile.visible.contains(c.id):c.id.equals(selected());
             b.setMessage(Component.literal(c.label+(profile.stage==11?" · "+tr(b.selected?"public":"hidden"):"")));
         }
         if(pageBack!=null){pageBack.active=page>0;pageBack.visible=!(profile.stage==7&&customMode);}
@@ -165,12 +170,25 @@ final class SetupScreen extends CanvasScreen {
         else if(profile.stage==2)profile.subtitles=c.id;
         else {
             String key=switch(profile.stage){case 5->"gender";case 6->"pronouns";case 7->"sexuality";case 8->"nationality";default->throw new IllegalStateException();};
-            if(c.id.equals("other")) {if(custom!=null){customMode=true;custom.visible=true;custom.setValue("");setFocused(custom);}}
-            else {customMode=false;if(c.id.isEmpty())profile.fields.remove(key);else profile.fields.put(key,c.id);if(custom!=null){custom.setValue(c.id);custom.visible=false;}}
+            if(c.id.equals("other")) {if(custom!=null){customMode=true;custom.visible=true;setFocused(custom);}}
+            else {
+                String value=c.id;
+                if(profile.stage==6||profile.stage==7) {
+                    try {value=IdentitySelections.toggle(key,profile.fields.getOrDefault(key,""),c.id);}
+                    catch(IllegalArgumentException limit) {status=tr("selection_limit");return;}
+                }
+                customMode=false;if(value.isEmpty())profile.fields.remove(key);else profile.fields.put(key,value);
+                if(custom!=null){custom.setValue(value);custom.visible=profile.stage==6;}
+            }
         }
         changed();refreshCards();
     }
-    private Map<String,Object> body() {return Map.of("stage",profile.stage,"fields",profile.fields,"spoken",profile.spoken,"subtitles",profile.subtitles,"visible",profile.visible);}
+    Map<String,Object> body() {
+        var fields=new LinkedHashMap<>(profile.fields);
+        // Empty values explicitly clear old selections on both server transports.
+        for(String key:List.of("gender","pronouns","sexuality"))fields.putIfAbsent(key,"");
+        return Map.of("stage",profile.stage,"fields",fields,"spoken",profile.spoken,"subtitles",profile.subtitles,"visible",profile.visible);
+    }
     private void advance(String action) {
         if(pending||capturing)return;
         pending=true;dirty=false;DuCardClient.send(action,body());
@@ -227,7 +245,7 @@ final class SetupScreen extends CanvasScreen {
             g.drawCenteredString(font,"DUCARD",420,88,UiDraw.MINT);
             g.drawCenteredString(font,tr(TITLES[s]),420,108,UiDraw.INK);return;
         }
-        paintPanel(g,tr(TITLES[s]),tr(s>=3&&s<=10?"fiction":s==11?"visible_help":"setup"));
+        paintPanel(g,tr(TITLES[s]),tr(s==7?"sexuality_multiple":s>=3&&s<=10?"fiction":s==11?"visible_help":"setup"));
         UiDraw.round(g,108,148,552,2,1,0xFF222936);
         UiDraw.round(g,108,148,(int)(552*(s/(double)Profile.REVIEW_STAGE)),2,1,UiDraw.MINT);
         g.drawString(font,String.format(Locale.ROOT,"%02d / %02d",s,Profile.REVIEW_STAGE),610,88,UiDraw.MUTED,false);
@@ -237,7 +255,10 @@ final class SetupScreen extends CanvasScreen {
             UiDraw.field(g,104,207,556,42);
             g.drawString(font,tr("limit")+": "+Profile.LIMITS.get(s==3?"name":"age"),112,264,UiDraw.MUTED,false);
         }
-        if(s==6&&customMode)UiDraw.field(g,112,344,540,28);
+        if(s==6) {
+            g.drawString(font,tr("pronouns_multiple"),112,310,UiDraw.MUTED,false);
+            UiDraw.field(g,112,344,540,28);
+        }
         if(s==7&&customMode){g.drawString(font,tr("custom"),112,195,UiDraw.MUTED,false);UiDraw.field(g,112,214,540,34);}
         if(s==9) {
             UiDraw.round(g,112,167,168,204,10,0xFF1E2430);
