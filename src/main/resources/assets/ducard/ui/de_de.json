@@ -42,6 +42,8 @@
   "fast": "Vorspulen · 2×",
   "capture": "Foto aufnehmen",
   "retake": "Neues Foto",
+  "change_skin": "Skin wechseln",
+  "skin_manager_error": "Skin-Manager konnte nicht geöffnet werden",
   "rotate": "Drehen",
   "zoom": "Zoom",
   "framing": "Bildausschnitt",

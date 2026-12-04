@@ -42,6 +42,8 @@
   "fast": "Avance rápido · 2×",
   "capture": "Hacer foto",
   "retake": "Repetir foto",
+  "change_skin": "Cambiar skin",
+  "skin_manager_error": "No se pudo abrir el gestor de skins",
   "rotate": "Girar",
   "zoom": "Zoom",
   "framing": "Encuadre",

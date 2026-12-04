@@ -3,7 +3,7 @@ loaderVersion="[1,)"
 license="All Rights Reserved; third-party assets retain their original terms"
 [[mods]]
 modId="ducard"
-version="1.0.2"
+version="1.0.3"
 displayName="DuCard"
 authors="arthouxyz"
 description='''Ducky's offline roleplay onboarding and private character cards.'''

@@ -27,6 +27,9 @@ e `docs/THIRD-PARTY-NOTICES.txt` para os avisos dos recursos incorporados.
 ## DuSMP lobby setup for Minecraft 1.21.1
 
 The DuCard mod and Paper companion both target Minecraft 1.21.1 exclusively.
+With Arthou's Skin Manager installed, **Change skin** on the photo step opens
+the wardrobe. Apply the skin, return to DuCard, then choose **Take photo**.
+
 Build both artifacts with `gradlew.bat :check :lobby:build`. Use the NeoForge
 JAR from `build/libs` in the client pack and on Islands and Adventure. Install
 the JAR from `lobby/build/libs` on the Paper lobby with AuthMe. The Paper build

@@ -25,7 +25,7 @@ final class SetupScreen extends CanvasScreen {
     private int reviewScroll,reviewHeight;
     private List<Choice> choices=List.of();
     private final List<ActionButton> cards=new ArrayList<>();
-    private ActionButton pageBack,pageNext,continueButton;
+    private ActionButton pageBack,pageNext,continueButton,changeSkinButton;
     private EditBox custom,searchBox;
     private ActionButton backToFlags;
     private boolean customMode;
@@ -35,7 +35,7 @@ final class SetupScreen extends CanvasScreen {
     SetupScreen(Profile profile) {super(profile.stage<=2?"en_us":profile.spoken);this.profile=profile;}
     @Override protected void init() {
         cards.clear();
-        custom=null;searchBox=null;pageBack=null;pageNext=null;backToFlags=null;
+        custom=null;searchBox=null;pageBack=null;pageNext=null;backToFlags=null;changeSkinButton=null;
         int s=profile.stage;
         if(s!=Profile.COMPLETE_STAGE) {
             if(s>0)button(400,405,85,tr("back"),()->advance("back"));
@@ -180,7 +180,19 @@ final class SetupScreen extends CanvasScreen {
         button(313,184,42,"−",()->rotation-=30);button(495,184,42,"+",()->rotation+=30);
         button(313,235,42,"−",()->zoom=Math.max(45,zoom-10));button(495,235,42,"+",()->zoom=Math.min(150,zoom+10));
         button(313,286,42,"−",()->framing=Math.max(-.6F,framing-.1F));button(495,286,42,"+",()->framing=Math.min(.6F,framing+.1F));
-        button(313,339,224,tr(profile.fields.containsKey("photo")?"retake":"capture"),()->{if(!capturing){capturing=true;captureNextTick=true;status=tr("photo_wait");}});
+        boolean hasSkinManager = SkinManagerBridge.installed();
+        String photoLabel = tr(profile.fields.containsKey("photo") ? "retake" : "capture");
+        button(313,339,hasSkinManager ? 126 : 224,photoLabel,() -> {
+            if (pending || capturing) return;
+            capturing = true;
+            captureNextTick = true;
+            status = tr("photo_wait");
+        });
+        if (hasSkinManager) {
+            changeSkinButton = button(451,339,132,tr("change_skin"),() -> {
+                if (!pending && !capturing && !SkinManagerBridge.open(this)) status = tr("skin_manager_error");
+            });
+        }
     }
     private void extraControls() {
         for(int i=0;i<EXTRA.size();i++) {
@@ -207,6 +219,7 @@ final class SetupScreen extends CanvasScreen {
             if(!releasing&&System.nanoTime()-finishedSince>900_000_000L){releasing=true;DuCardClient.send("release",Map.of());}
         }
         if(continueButton!=null)continueButton.active=!pending&&!capturing;
+        if(changeSkinButton!=null)changeSkinButton.active=!pending&&!capturing;
     }
     @Override void paint(GuiGraphics g,int mx,int my,float partial) {
         int s=profile.stage;

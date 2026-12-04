@@ -42,6 +42,8 @@
   "fast": "Fast forward · 2×",
   "capture": "Take photo",
   "retake": "Retake photo",
+  "change_skin": "Change skin",
+  "skin_manager_error": "Could not open Skin Manager",
   "rotate": "Rotate",
   "zoom": "Zoom",
   "framing": "Framing",
