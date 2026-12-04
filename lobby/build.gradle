@@ -17,6 +17,7 @@ sourceSets.main.java {
     include 'com/arthou/ducard/data/**', 'com/arthou/ducard/lobby/**'
 }
 tasks.named('processResources') {
+    inputs.property('version', project.version)
     filesMatching('plugin.yml') { expand(version: project.version) }
 }
 tasks.named('jar') {
