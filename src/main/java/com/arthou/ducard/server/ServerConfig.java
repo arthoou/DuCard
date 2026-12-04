@@ -6,6 +6,7 @@ import java.nio.file.*;
 
 public final class ServerConfig {
     public boolean onboarding = true;
+    public boolean profileReader;
     public double stagingOffsetY = 80;
     public Double stagingX, stagingY, stagingZ;
     public Double spawnX, spawnY, spawnZ;

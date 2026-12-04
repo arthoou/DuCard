@@ -8,6 +8,7 @@ import net.minecraft.client.gui.screens.ConnectScreen;
 import net.minecraft.client.gui.screens.TitleScreen;
 import net.minecraft.client.multiplayer.ServerData;
 import net.minecraft.client.multiplayer.resolver.ServerAddress;
+import net.minecraft.network.chat.Component;
 import net.neoforged.neoforge.client.event.ClientTickEvent;
 import java.nio.file.*;
 import java.util.*;
@@ -16,7 +17,11 @@ import java.util.*;
 final class IntegrationCheck {
     private static long started=System.nanoTime();
     private static boolean connected,done,capturing,shot;
+    private static final boolean lobby=Boolean.getBoolean("ducard.integrationLobby");
+    private static boolean rejoining, resumed;
     private static int phase,lastStage=-1,wait,closingTicks;
+    private static int authTicks;
+    private static long reconnectAt;
     private static double stagingY;
     private IntegrationCheck() {}
     static void tick(ClientTickEvent.Post event) {
@@ -26,16 +31,32 @@ final class IntegrationCheck {
             if(System.nanoTime()-started>180_000_000_000L)throw new IllegalStateException("Client/server scenario timed out; phase="+phase+", stage="+lastStage);
             if(mc.getOverlay()!=null)return;
             if(!connected) {
+                if(System.nanoTime()<reconnectAt)return;
                 connected=true;
+                if(lobby)mc.options.pauseOnLostFocus=false;
                 String address="127.0.0.1:"+System.getProperty("ducard.testPort");
                 ConnectScreen.startConnecting(new TitleScreen(),mc,ServerAddress.parseString(address),new ServerData("DuCard local test",address,ServerData.Type.OTHER),false,null);
                 return;
             }
             if(mc.player==null||mc.level==null)return;
+            if(lobby && lastStage<0 && !(mc.screen instanceof SetupScreen) && ++authTicks==30)
+                mc.player.connection.sendCommand(rejoining ? "login DuCard-local-test-124937"
+                    : "register DuCard-local-test-124937 DuCard-local-test-124937");
             if(phase==0&&mc.screen instanceof SetupScreen setup) {
                 Profile p=setup.profile;
                 if(p.stage!=lastStage){lastStage=p.stage;wait=0;DuCard.LOG.info("DuCard integration stage {}",lastStage);}
                 if(++wait<15||setup.pending)return;
+                if(lobby && p.stage==4 && !rejoining) {
+                    rejoining=true;connected=false;lastStage=-1;authTicks=0;
+                    reconnectAt=System.nanoTime()+2_000_000_000L;
+                    mc.player.connection.getConnection().disconnect(Component.literal("DuCard draft checkpoint"));
+                    mc.disconnect();
+                    return;
+                }
+                if(rejoining && !resumed) {
+                    if(p.stage!=4)throw new IllegalStateException("Lobby did not resume the saved stage");
+                    resumed=true;
+                }
                 if(p.stage==0)stagingY=mc.player.getY();
                 switch(p.stage) {
                     case 1 -> p.spoken="pt_br";
@@ -68,16 +89,18 @@ final class IntegrationCheck {
                 DuCardClient.send(p.stage==12?"finish":"next",Map.of("stage",p.stage,"fields",p.fields,"spoken",p.spoken,"subtitles",p.subtitles,"visible",p.visible));
             }else if(phase==1&&mc.screen==null&&DuCardClient.current!=null&&!DuCardClient.current.setupLocked) {
                 if(++wait<30)return;
-                if(mc.player.getY()>stagingY-30)throw new IllegalStateException("Final spawn teleport failed");
+                if(lobby && Math.abs(mc.player.getY()-stagingY)>8)throw new IllegalStateException("Lobby onboarding moved the player");
+                if(!lobby && mc.player.getY()>stagingY-30)throw new IllegalStateException("Final spawn teleport failed");
                 if(mc.player.isNoGravity())throw new IllegalStateException("Gravity was not restored");
                 phase=2;wait=0;
+                DuCard.LOG.info("DuCard integration completion screen closed");
                 mc.player.connection.sendCommand("ducard view "+mc.getUser().getName());
             }else if(phase==2&&mc.screen instanceof CardScreen) {
                 Profile publicCard=DuCardClient.current;
                 if(publicCard.fields.containsKey("gender")||publicCard.fields.containsKey("pronouns")||publicCard.fields.containsKey("sexuality")||publicCard.fields.containsKey("biography"))throw new IllegalStateException("Private profile data leaked");
                 if(!publicCard.fields.keySet().equals(Set.of("name","photo","nationality")))throw new IllegalStateException("Wrong public card fields");
                 if(!publicCard.fields.get("nationality").equals("BR"))throw new IllegalStateException("Nationality was not saved");
-                Files.createDirectories(output());Files.writeString(output().resolve("result.json"),DuCard.JSON.toJson(Map.of("status","passed","stages",14,"photoCaptured",true,"privacyVerified",true,"spawnRestored",true,"languages",List.of("pt_br","de_de"))));
+                Files.createDirectories(output());Files.writeString(output().resolve("result.json"),DuCard.JSON.toJson(Map.of("status","passed","stages",14,"photoCaptured",true,"privacyVerified",true,"lobby",lobby,"resumed",resumed,"languages",List.of("pt_br","de_de"))));
                 DuCard.LOG.info("DuCard client/server integration check passed");done=true;closingTicks=30;mc.disconnect();
             }
         }catch(Exception ex) {fail(ex);}

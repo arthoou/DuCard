@@ -1,0 +1,8 @@
+name: DuCard-Lobby
+main: com.arthou.ducard.lobby.DuCardLobby
+version: '${version}'
+api-version: '1.21.1'
+depend: [AuthMe]
+commands:
+  ducard:
+    description: Open your DuCard or view an online player's public card.

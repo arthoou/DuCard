@@ -1,0 +1,26 @@
+plugins { id 'java' }
+
+version = rootProject.version
+java { toolchain.languageVersion = JavaLanguageVersion.of(21) }
+repositories {
+    mavenCentral()
+    maven { url = 'https://repo.purpurmc.org/snapshots' }
+}
+dependencies {
+    compileOnly 'io.papermc.paper:paper-api:1.21.1-R0.1-SNAPSHOT'
+    compileOnly files(providers.gradleProperty('authMeJar').orElse(
+        rootProject.file('../../dusmp-network-chat/backend/paper/libs/AuthMe.jar').absolutePath))
+    implementation 'com.google.code.gson:gson:2.11.0'
+}
+sourceSets.main.java {
+    srcDir rootProject.file('src/main/java')
+    include 'com/arthou/ducard/data/**', 'com/arthou/ducard/lobby/**'
+}
+tasks.named('processResources') {
+    filesMatching('plugin.yml') { expand(version: project.version) }
+}
+tasks.named('jar') {
+    from { configurations.runtimeClasspath.findAll { it.name.startsWith('gson-') }.collect { zipTree(it) } }
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+    archiveBaseName = 'DuCard-Lobby'
+}

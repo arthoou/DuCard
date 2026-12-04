@@ -2,6 +2,8 @@ package com.arthou.ducard.server;
 
 import com.arthou.ducard.*;
 import com.arthou.ducard.data.Profile;
+import com.arthou.ducard.data.DuCardService;
+import com.arthou.ducard.data.SetupFlow;
 import com.arthou.ducard.api.NationalityChangedEvent;
 import com.google.gson.JsonObject;
 import net.minecraft.commands.Commands;
@@ -22,11 +24,14 @@ import net.neoforged.neoforge.event.entity.item.ItemTossEvent;
 import net.neoforged.neoforge.event.entity.living.LivingIncomingDamageEvent;
 import net.neoforged.neoforge.event.tick.PlayerTickEvent;
 import net.neoforged.neoforge.event.RegisterCommandsEvent;
+import net.neoforged.fml.loading.FMLPaths;
 import java.util.*;
 
 public final class SetupServer {
     private static ProfileStore store;
     private static ServerConfig config;
+    private static DuCardService reader;
+    private static final Map<UUID, Profile> documents = new HashMap<>();
     private record Lock(Vec3 at, ServerLevel level, boolean gravity, boolean physics) {}
     private static final Map<UUID,Lock> locks = new HashMap<>();
     private static final Set<UUID> editing = new HashSet<>();
@@ -36,11 +41,27 @@ public final class SetupServer {
     private static final Map<UUID,Integer> grace = new HashMap<>();
 
     @SubscribeEvent public static void start(ServerAboutToStartEvent e) {
-        config=ServerConfig.load();store=new ProfileStore(e.getServer().getWorldPath(net.minecraft.world.level.storage.LevelResource.ROOT).resolve("ducard"));store.loadAll();
+        config=ServerConfig.load();
+        if (config.profileReader) {
+            try {
+                reader = new DuCardService(FMLPaths.CONFIGDIR.get().resolve("ducard-service.properties"));
+            } catch (Exception failure) {
+                throw new IllegalStateException("Cannot configure the DuCard profile reader", failure);
+            }
+        } else {
+            store=new ProfileStore(e.getServer().getWorldPath(net.minecraft.world.level.storage.LevelResource.ROOT).resolve("ducard"));
+            store.loadAll();
+        }
     }
     @SubscribeEvent public static void stop(ServerStoppingEvent e) {
+        if (reader != null) {
+            reader = null;
+            documents.clear();
+            return;
+        }
+        if (store == null) return;
         for (var p:e.getServer().getPlayerList().getPlayers()) unlock(p,false);
-        store.close();locks.clear();editing.clear();rates.clear();grace.clear();finishDeadline.clear();
+        store.close();store=null;locks.clear();editing.clear();rates.clear();grace.clear();finishDeadline.clear();
     }
     @SubscribeEvent public static void started(ServerStartedEvent e) {
         if(Boolean.getBoolean("ducard.smokeServer")) {
@@ -50,6 +71,16 @@ public final class SetupServer {
     }
     @SubscribeEvent public static void join(PlayerEvent.PlayerLoggedInEvent e) {
         if (!(e.getEntity() instanceof ServerPlayer p)) return;
+        if (reader != null) {
+            var service = reader;
+            var server = p.server;
+            var id = p.getUUID();
+            service.read(id).thenAccept(row -> server.execute(() -> {
+                if (reader == service && row.profile() != null && server.getPlayerList().getPlayer(id) == p)
+                    documents.put(id, row.profile());
+            }));
+            return;
+        }
         var data=store.get(p.getUUID());
         if (data.originalNoGravity != null) p.setNoGravity(data.originalNoGravity);
         if (data.originalNoPhysics != null) p.noPhysics = data.originalNoPhysics;
@@ -61,6 +92,10 @@ public final class SetupServer {
     }
     @SubscribeEvent public static void leave(PlayerEvent.PlayerLoggedOutEvent e) {
         if (e.getEntity() instanceof ServerPlayer p) {
+            if (reader != null) {
+                documents.remove(p.getUUID());
+                return;
+            }
             unlock(p,store.get(p.getUUID()).complete); store.save(store.get(p.getUUID()));editing.remove(p.getUUID());rates.remove(p.getUUID());grace.remove(p.getUUID());
             if(Boolean.getBoolean("ducard.integrationServer"))p.level().getServer().execute(()->p.level().getServer().halt(false));
         }
@@ -68,11 +103,13 @@ public final class SetupServer {
     public static boolean locked(UUID id) { return locks.containsKey(id); }
     public static Optional<Profile> ownDocument(ServerPlayer player) {
         if (!player.server.isSameThread()) throw new IllegalStateException("DuCard documents require the server thread");
+        if (reader != null) return Optional.ofNullable(documents.get(player.getUUID())).map(profile -> profile.copy(false));
         if (store == null) return Optional.empty();
         var profile=store.get(player.getUUID());
         return profile.complete ? Optional.of(profile.copy(false)) : Optional.empty();
     }
     public static Optional<String> nationality(UUID id) {
+        if (reader != null) return Optional.ofNullable(documents.get(id)).map(profile -> profile.fields.get("nationality"));
         if(store==null)return Optional.empty();
         var p=store.get(id);return p.complete?Optional.ofNullable(p.published.get("nationality")):Optional.empty();
     }
@@ -86,6 +123,7 @@ public final class SetupServer {
             config.spawnY==null?pos.getY()+1:config.spawnY,config.spawnZ==null?pos.getZ()+0.5:config.spawnZ);
     }
     public static void begin(ServerPlayer p) {
+        if (reader != null) return;
         if (!locked(p.getUUID())) {
             var l=level(p);var s=spawn(l);
             double x=config.stagingX==null?s.x:config.stagingX, z=config.stagingZ==null?s.z:config.stagingZ;
@@ -129,6 +167,7 @@ public final class SetupServer {
     @SubscribeEvent public static void drop(ItemTossEvent e) { if(locked(e.getPlayer().getUUID()))e.setCanceled(true); }
 
     public static void request(ServerPlayer player,Network.Request packet) {
+        if (reader != null) return;
         UUID id=player.getUUID();long now=System.nanoTime();
         var rate=rates.get(id);
         if(rate==null||now-rate.since>1_000_000_000L)rate=new Rate(now,0);
@@ -149,38 +188,12 @@ public final class SetupServer {
                 }
             }
             if(!editing.contains(id))throw new IllegalArgumentException("Open your profile before editing");
-            var obj=DuCard.JSON.fromJson(packet.body(),JsonObject.class);
-            if(obj==null||!obj.has("stage")||obj.get("stage").getAsInt()!=p.stage)throw new IllegalArgumentException("Stale setup step");
-            Profile next=p.copy(false);
-            if(obj.has("fields")) {
-                var fields=obj.getAsJsonObject("fields");if(fields.size()>Profile.LIMITS.size())throw new IllegalArgumentException("Too many fields");
-                for(var entry:fields.entrySet()) {
-                    String value=Profile.clean(entry.getKey(),entry.getValue().getAsString());
-                    if(entry.getKey().equals("photo")&&!value.isEmpty()) validatePhoto(value);
-                    if(value.isEmpty())next.fields.remove(entry.getKey());else next.fields.put(entry.getKey(),value);
-                }
-            }
-            if(obj.has("spoken"))next.spoken=Profile.locale(obj.get("spoken").getAsString());
-            if(obj.has("subtitles"))next.subtitles=Profile.locale(obj.get("subtitles").getAsString());
-            if(obj.has("visible")) {
-                next.visible.clear();
-                for(var key:obj.getAsJsonArray("visible")) {
-                    String k=key.getAsString();if(!Profile.LIMITS.containsKey(k))throw new IllegalArgumentException("Invalid visibility");next.visible.add(k);
-                }
-            }
             String oldCountry=p.published.getOrDefault("nationality","");
-            switch(packet.action()) {
-                case "draft" -> {}
-                case "privacy" -> {if(p.complete)p.publishedVisible=new LinkedHashSet<>(next.visible);}
-                case "next" -> {if(p.stage>=Profile.REVIEW_STAGE)throw new IllegalArgumentException("Confirm the character");next.requireStage(p.stage);next.stage++;}
-                case "back" -> next.stage=Math.max(1,p.stage-1);
-                case "photo" -> {if(p.stage!=Profile.REVIEW_STAGE)throw new IllegalArgumentException("Review first");next.stage=9;}
-                case "finish" -> {if(p.stage!=Profile.REVIEW_STAGE)throw new IllegalArgumentException("Review first");next.requireComplete();next.complete=true;next.stage=Profile.COMPLETE_STAGE;}
-                default -> throw new IllegalArgumentException("Unknown action");
-            }
-            p.fields=next.fields;p.visible=next.visible;p.spoken=next.spoken;p.subtitles=next.subtitles;p.stage=next.stage;p.complete=next.complete;
+            var body=DuCard.JSON.fromJson(packet.body(),JsonObject.class);
+            var next=SetupFlow.update(p,packet.action(),body);
+            p.fields=next.fields;p.visible=next.visible;p.spoken=next.spoken;p.subtitles=next.subtitles;
+            p.stage=next.stage;p.complete=next.complete;p.published=next.published;p.publishedVisible=next.publishedVisible;
             if(packet.action().equals("finish")) {
-                p.publish();
                 if(locked(id))finishDeadline.put(id,player.level().getServer().getTickCount()+900);
             }
             store.save(p);
@@ -194,18 +207,9 @@ public final class SetupServer {
         var data=store.get(player.getUUID()).copy(false);data.setupLocked=locked(player.getUUID());
         Network.send(player,"setup",data);
     }
-    private static void validatePhoto(String value) throws Exception {
-        byte[] bytes=Base64.getDecoder().decode(value);
-        if(bytes.length>16384 || bytes.length<24 || bytes[0]!=(byte)0x89 || bytes[1]!='P' || bytes[2]!='N' || bytes[3]!='G')throw new IllegalArgumentException("Invalid photo");
-        var in=javax.imageio.ImageIO.createImageInputStream(new java.io.ByteArrayInputStream(bytes));
-        try(in) {
-            var readers=javax.imageio.ImageIO.getImageReadersByFormatName("png");var reader=readers.next();
-            try {reader.setInput(in);if(reader.getWidth(0)>192||reader.getHeight(0)>192)throw new IllegalArgumentException("Photo too large");if(reader.read(0)==null)throw new IllegalArgumentException("Invalid PNG");}
-            finally {reader.dispose();}
-        }
-    }
     @SubscribeEvent public static void commands(RegisterCommandsEvent e) {
-        var root=Commands.literal("ducard").executes(c->{var p=c.getSource().getPlayerOrException();if(locked(p.getUUID()))sendSetup(p);else Network.send(p,"card",store.get(p.getUUID()).copy(false));return 1;});
+        var root=Commands.literal("ducard").requires(source -> reader == null)
+            .executes(c->{var p=c.getSource().getPlayerOrException();if(locked(p.getUUID()))sendSetup(p);else Network.send(p,"card",store.get(p.getUUID()).copy(false));return 1;});
         root.then(Commands.literal("setup").executes(c->{var p=c.getSource().getPlayerOrException();if(store.get(p.getUUID()).complete)store.get(p.getUUID()).stage=0;begin(p);return 1;}));
         root.then(Commands.literal("edit").executes(c->{request(c.getSource().getPlayerOrException(),new Network.Request("edit","{}"));return 1;}));
         root.then(Commands.literal("settings").executes(c->{request(c.getSource().getPlayerOrException(),new Network.Request("settings","{}"));return 1;}));
@@ -215,7 +219,14 @@ public final class SetupServer {
             else Network.send(c.getSource().getPlayerOrException(),"public",profile.copy(true));return 1;
         })));
         root.then(Commands.literal("admin").requires(s->s.hasPermission(2))
-            .then(Commands.literal("reload").executes(c->{config=ServerConfig.load();c.getSource().sendSuccess(()->Component.literal("DuCard reloaded"),true);return 1;}))
+            .then(Commands.literal("reload").executes(c->{
+                var next = ServerConfig.load();
+                if (next.profileReader != config.profileReader) {
+                    c.getSource().sendFailure(Component.literal("Changing DuCard server mode requires a restart"));
+                    return 0;
+                }
+                config=next;c.getSource().sendSuccess(()->Component.literal("DuCard reloaded"),true);return 1;
+            }))
             .then(Commands.literal("reset").then(Commands.argument("player",EntityArgument.player()).executes(c->{
                 var target=EntityArgument.getPlayer(c,"player");var p=store.get(target.getUUID());p.complete=false;p.stage=0;p.fields.clear();p.published.clear();p.publishedVisible.clear();p.visible=new LinkedHashSet<>(Set.of("name","nationality","photo"));p.spoken="en_us";p.subtitles="en_us";store.save(p);begin(target);return 1;
             }))));

@@ -3,19 +3,19 @@ loaderVersion="[1,)"
 license="All Rights Reserved; third-party assets retain their original terms"
 [[mods]]
 modId="ducard"
-version="1.0.1"
+version="1.0.2"
 displayName="DuCard"
 authors="arthouxyz"
 description='''Ducky's offline roleplay onboarding and private character cards.'''
 [[dependencies.ducard]]
 modId="neoforge"
 type="required"
-versionRange="[21.1.0,21.2)"
+versionRange="[21.1.228,21.2)"
 ordering="NONE"
 side="BOTH"
 [[dependencies.ducard]]
 modId="minecraft"
 type="required"
-versionRange="[1.21.1,1.22)"
+versionRange="[1.21.1]"
 ordering="NONE"
 side="BOTH"
