@@ -37,20 +37,24 @@ the JAR from `lobby/build/libs` on the Paper lobby with AuthMe. The Paper build
 uses the DuSMP workspace's AuthMe JAR by default. Use `-PauthMeJar=<absolute path>`
 when building from a standalone checkout.
 
-Point these private properties files at the DuSMP Network Service, using the
-token for each process's existing role:
+Point the private properties files at the DuSMP Network Service using each
+process's existing role token.
 
 | Process | Properties file | Service role |
 |---|---|---|
 | Paper lobby | `plugins/DuCard-Lobby/service.properties` | `lobby` |
-| Islands and Adventure | `config/ducard-service.properties` | `islands` or `adventure` |
+| Islands and Adventure | `config/ducard-service.properties` (optional override) | `islands` or `adventure` |
 | Velocity | `plugins/dusmp-routing/ducard-service.properties` | `proxy` |
 
-Each properties file needs `service-url` and `service-token`. On Islands and
-Adventure set `"profileReader": true` in `config/ducard-server.json` before
-starting the backend. This mode loads completed cards for DuOS and skips the
-standalone onboarding lifecycle. The Velocity settings file enables the gate
-on its next start. Keep Velocity's initial destination set to the lobby.
+Each properties file in the table uses `service-url` and `service-token`. On Islands and
+Adventure, DuCard uses the existing `config/dusmp-network-service.properties`
+to read completed lobby cards for DuOS. Dedicated servers with that file skip
+standalone onboarding, even if an older DuCard configuration enabled it.
+On servers without the shared Network Service configuration, set
+`"profileReader": true` and provide `ducard-service.properties`. That file also
+supports a DuCard-specific service endpoint on Islands and Adventure.
+The Velocity settings file enables the gate on its next start. Keep Velocity's
+initial destination set to the lobby.
 
 Use the fresh shared profile store for production. The old test-world files
 are outside this setup. Stage all four components and check the client pack

@@ -25,6 +25,7 @@ import net.neoforged.neoforge.event.entity.living.LivingIncomingDamageEvent;
 import net.neoforged.neoforge.event.tick.PlayerTickEvent;
 import net.neoforged.neoforge.event.RegisterCommandsEvent;
 import net.neoforged.fml.loading.FMLPaths;
+import java.nio.file.Files;
 import java.util.*;
 
 public final class SetupServer {
@@ -42,9 +43,15 @@ public final class SetupServer {
 
     @SubscribeEvent public static void start(ServerAboutToStartEvent e) {
         config=ServerConfig.load();
-        if (config.profileReader) {
+        var configDir = FMLPaths.CONFIGDIR.get();
+        var duCardSettings = configDir.resolve("ducard-service.properties");
+        var networkSettings = configDir.resolve("dusmp-network-service.properties");
+        boolean usesNetworkService = e.getServer().isDedicatedServer() && Files.exists(networkSettings);
+        if (config.profileReader || usesNetworkService) {
             try {
-                reader = new DuCardService(FMLPaths.CONFIGDIR.get().resolve("ducard-service.properties"));
+                reader = usesNetworkService && !Files.exists(duCardSettings)
+                    ? DuCardService.fromNetworkService(networkSettings)
+                    : new DuCardService(duCardSettings);
             } catch (Exception failure) {
                 throw new IllegalStateException("Cannot configure the DuCard profile reader", failure);
             }

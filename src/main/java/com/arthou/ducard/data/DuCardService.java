@@ -19,12 +19,20 @@ public final class DuCardService {
     private final String token;
 
     public DuCardService(Path file) throws IOException {
+        this(file, "service-url", "service-token");
+    }
+
+    public static DuCardService fromNetworkService(Path file) throws IOException {
+        return new DuCardService(file, "endpoint", "token");
+    }
+
+    private DuCardService(Path file, String endpointKey, String tokenKey) throws IOException {
         var config = new Properties();
         try (var reader = Files.newBufferedReader(file)) {
             config.load(reader);
         }
-        endpoint = URI.create(config.getProperty("service-url", ""));
-        token = config.getProperty("service-token", "");
+        endpoint = URI.create(config.getProperty(endpointKey, ""));
+        token = config.getProperty(tokenKey, "");
         if (endpoint.getHost() == null || !("http".equals(endpoint.getScheme()) || "https".equals(endpoint.getScheme()))
                 || endpoint.getUserInfo() != null || token.length() < 32)
             throw new IOException("Invalid DuCard service configuration");
