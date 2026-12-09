@@ -85,10 +85,12 @@ public final class SetupServer {
         if (data.originalNoGravity != null) p.setNoGravity(data.originalNoGravity);
         if (data.originalNoPhysics != null) p.noPhysics = data.originalNoPhysics;
         data.originalNoGravity = null; data.originalNoPhysics = null;
+        boolean dedicated = p.server.isDedicatedServer();
         if (data.complete && data.stage == Profile.COMPLETE_STAGE) {
-            teleport(p,level(p),spawn(level(p)));data.stage=Profile.REVIEW_STAGE;store.save(data);
+            if (dedicated) teleport(p,level(p),spawn(level(p)));
+            data.stage=Profile.REVIEW_STAGE;store.save(data);
         }
-        if (config.onboarding && !data.complete) begin(p);
+        if (dedicated && config.onboarding && !data.complete) begin(p);
     }
     @SubscribeEvent public static void leave(PlayerEvent.PlayerLoggedOutEvent e) {
         if (e.getEntity() instanceof ServerPlayer p) {

@@ -1,8 +1,9 @@
-DUCARD 1.0.4 — MINECRAFT 1.21.1 / NEOFORGE 21.1.228+ / JAVA 21
+DUCARD 1.0.5 — MINECRAFT 1.21.1 / NEOFORGE 21.1.228+ / JAVA 21
 Autor: arthouxyz
 
 INSTALAÇÃO
 Instale o mesmo JAR em mods/ no cliente e no servidor NeoForge 1.21.1.
+Em mundos de um jogador, abra o cadastro com /ducard setup.
 Este build é o port do DuCard 1.21.11 para Minecraft 1.21.1.
 NEXEL é opcional. DuTTS é a referência de vozes do processo de desenvolvimento;
 não é necessário instalar DuTTS, Ducky AI ou Show Your Identity para usar o DuCard.
