@@ -53,11 +53,11 @@ public final class Profile {
         return v;
     }
     public void requireStage(int step) {
-        String required = switch(step) { case 3 -> "name"; case 4 -> "age"; case 8 -> "nationality"; case 9 -> "photo"; default -> ""; };
+        String required = switch(step) { case 3 -> "name"; case 4 -> "age"; case 9 -> "photo"; default -> ""; };
         if (!required.isEmpty() && fields.getOrDefault(required, "").isBlank())
             throw new IllegalArgumentException("Please complete " + required);
     }
-    public void requireComplete() { for (int s : new int[]{3,4,8,9}) requireStage(s); }
+    public void requireComplete() { for (int s : new int[]{3,4,9}) requireStage(s); }
     public static String locale(String input) {
         if (input == null || !input.matches("[a-z]{2,3}(_[a-z]{2})?"))
             throw new IllegalArgumentException("Invalid language");

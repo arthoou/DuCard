@@ -1,4 +1,4 @@
-DUCARD 1.0.6 — MINECRAFT 1.21.1 / NEOFORGE 21.1.228+ / JAVA 21
+DUCARD 1.0.8 — MINECRAFT 1.21.1 / NEOFORGE 21.1.228+ / JAVA 21
 Autor: arthouxyz
 
 INSTALAÇÃO
@@ -45,7 +45,7 @@ Idiomas que o NEXEL não reconhece são informados como indisponíveis, sem grav
 
 FICHAS E PRIVACIDADE
 As perguntas tratam de personagens fictícios, nunca da identidade real do jogador.
-Nome, idade, nacionalidade e foto são necessários. As demais informações são opcionais.
+Nome, idade e foto são necessários. A nacionalidade é opcional. Se não quiser informar um país, escolha Continuar na etapa de nacionalidade.
 O menu contém os 32 PNG de bandeiras do Show Your Identity, com pesquisa e paginação,
 mais Heterossexual, Outro e Prefiro não informar. O código do mod de referência não foi importado.
 Bandeiras e pronomes aparecem somente nas interfaces; não há alteração de nome acima do jogador,

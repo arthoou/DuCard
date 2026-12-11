@@ -30,11 +30,22 @@ class LobbyWireTest {
         assertThrows(IOException.class,() -> LobbyWire.decode(new byte[LobbyWire.MAX_FRAME + 1]));
     }
 
+    @Test void canContinueWithoutChoosingANationality() throws Exception {
+        var profile = new Profile();
+        profile.stage = 8;
+        var body = JsonData.JSON.toJsonTree(Map.of("stage",profile.stage,"fields",Map.of("gender","non_binary")));
+        var request = LobbyWire.decode(LobbyWire.encode("next",body));
+        var next = SetupFlow.update(profile,request.action(),request.body().getAsJsonObject());
+        assertEquals(9,next.stage);
+        assertEquals("non_binary",next.fields.get("gender"));
+        assertFalse(next.fields.containsKey("nationality"));
+    }
+
     @Test void draftAndFinishReuseValidationAndPublishOnlyOnFinish() throws Exception {
         var profile = new Profile();
         profile.stage = Profile.REVIEW_STAGE;
-        var required = Map.of("name","Test","age","19","nationality","NL","photo",portrait());
-        var body = JsonData.JSON.toJsonTree(Map.of("stage",profile.stage,"fields",required)).getAsJsonObject();
+        var fields = Map.of("name","Test","age","19","gender","non_binary","photo",portrait());
+        var body = JsonData.JSON.toJsonTree(Map.of("stage",profile.stage,"fields",fields)).getAsJsonObject();
         var draft = SetupFlow.update(profile,"draft",body);
         assertFalse(draft.complete);
         assertTrue(draft.published.isEmpty());
@@ -42,7 +53,8 @@ class LobbyWireTest {
         var finished = SetupFlow.update(draft,"finish",body);
         assertTrue(finished.complete);
         assertEquals(Profile.COMPLETE_STAGE,finished.stage);
-        assertEquals(required,finished.published);
+        assertEquals(fields,finished.published);
+        assertFalse(finished.copy(true).fields.containsKey("nationality"));
         assertThrows(IllegalArgumentException.class,() -> SetupFlow.update(finished,"finish",body));
     }
 
